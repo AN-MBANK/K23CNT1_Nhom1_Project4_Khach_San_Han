@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quản lý loại phòng - HAN Hotel Admin</title>
+  <link rel="stylesheet" href="../css/reset.css">
+  <link rel="stylesheet" href="../css/Blqh_sidebar.css">
+  <link rel="stylesheet" href="../css/Blqh_quan-tri.css">
+</head>
+<body>
+  <button class="sidebar-toggle" aria-label="Menu">☰</button>
+  <div class="sidebar-overlay"></div>
+
+  <aside class="sidebar">
+    <div class="sidebar-logo">
+      <a href="Blqh_index.html">HAN Hotel <span>Admin Panel</span></a>
+    </div>
+    <nav class="sidebar-menu">
+      <a href="Blqh_index.html" class="menu-item">📊 Dashboard</a>
+      <a href="Blqh_phong.html" class="menu-item">🏨 Phòng</a>
+      <a href="Blqh_loai-phong.html" class="menu-item active">🏷️ Loại phòng</a>
+      <a href="Blqh_dat-phong.html" class="menu-item">📋 Đặt phòng</a>
+      <a href="Blqh_khach-hang.html" class="menu-item">👥 Khách hàng</a>
+      <a href="Blqh_nhan-vien.html" class="menu-item">👨‍💼 Nhân viên</a>
+      <a href="Blqh_dich-vu.html" class="menu-item">🛎️ Dịch vụ</a>
+      <a href="Blqh_khuyen-mai.html" class="menu-item">🎁 Khuyến mãi</a>
+      <a href="Blqh_hoa-don.html" class="menu-item">🧾 Hóa đơn</a>
+      <a href="Blqh_danh-gia.html" class="menu-item">⭐ Đánh giá</a>
+    </nav>
+    <div class="sidebar-user">
+      <span>👤 Admin</span>
+      <a href="Blqh_dang-nhap.html">Đăng xuất</a>
+    </div>
+  </aside>
+
+  <main class="admin-content">
+    <div class="top-bar">
+      <h1>🏷️ Quản lý loại phòng</h1>
+      <div class="top-bar-actions">
+        <input type="text" id="room-type-search-input" placeholder="Tìm kiếm loại phòng...">
+        <button class="notification-btn" aria-label="Thông báo">🔔</button>
+        <div class="user-avatar">A</div>
+      </div>
+    </div>
+
+    <div class="page-content">
+      <!-- Page Header -->
+      <div class="page-header">
+        <div></div>
+        <button class="btn btn-primary" id="open-add-room-type">+ Thêm loại phòng</button>
+      </div>
+
+      <!-- Room Type Cards Grid -->
+      <div class="room-type-grid">
+        <!-- Standard -->
+        <div class="room-type-card">
+          <div class="card-header">
+            <h3>Standard</h3>
+          </div>
+          <div class="card-body">
+            <div class="price">800.000đ / đêm</div>
+            <div class="max-guests">👥 Tối đa 2 người</div>
+            <div class="description">Phòng tiêu chuẩn tiện nghi, phù hợp cho nghỉ ngơi ngắn ngày. Trang bị đầy đủ tiện ích cơ bản.</div>
+            <div class="card-actions">
+              <button class="btn btn-edit btn-edit-room-type">Sửa</button>
+              <button class="btn btn-delete btn-delete-room-type">Xóa</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Superior -->
+        <div class="room-type-card">
+          <div class="card-header">
+            <h3>Superior</h3>
+          </div>
+          <div class="card-body">
+            <div class="price">1.200.000đ / đêm</div>
+            <div class="max-guests">👥 Tối đa 3 người</div>
+            <div class="description">Phòng Superior rộng rãi hơn với view đẹp. Bao gồm minibar và khu vực ngồi thoải mái.</div>
+            <div class="card-actions">
+              <button class="btn btn-edit btn-edit-room-type">Sửa</button>
+              <button class="btn btn-delete btn-delete-room-type">Xóa</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Deluxe -->
+        <div class="room-type-card">
+          <div class="card-header">
+            <h3>Deluxe</h3>
+          </div>
+          <div class="card-body">
+            <div class="price">1.800.000đ / đêm</div>
+            <div class="max-guests">👥 Tối đa 3 người</div>
+            <div class="description">Phòng Deluxe cao cấp với ban công riêng, bồn tắm lớn và dịch vụ phòng miễn phí.</div>
+            <div class="card-actions">
+              <button class="btn btn-edit btn-edit-room-type">Sửa</button>
+              <button class="btn btn-delete btn-delete-room-type">Xóa</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Suite -->
+        <div class="room-type-card">
+          <div class="card-header">
+            <h3>Suite</h3>
+          </div>
+          <div class="card-body">
+            <div class="price">3.500.000đ / đêm</div>
+            <div class="max-guests">👥 Tối đa 4 người</div>
+            <div class="description">Phòng Suite sang trọng với phòng khách riêng, view panoramic và dịch vụ butler cá nhân.</div>
+            <div class="card-actions">
+              <button class="btn btn-edit btn-edit-room-type">Sửa</button>
+              <button class="btn btn-delete btn-delete-room-type">Xóa</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Add/Edit Room Type Modal -->
+  <div class="modal-overlay" id="room-type-modal">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 id="modal-title-room-type">Thêm loại phòng mới</h2>
+        <button class="modal-close">✕</button>
+      </div>
+      <div class="modal-body">
+        <form id="room-type-form">
+          <div class="form-group">
+            <label for="ten-loai-phong">Tên loại phòng</label>
+            <input type="text" id="ten-loai-phong" placeholder="Ví dụ: Standard">
+          </div>
+          <div class="form-group">
+            <label for="don-gia">Đơn giá (VNĐ/đêm)</label>
+            <input type="number" id="don-gia" placeholder="Ví dụ: 800000">
+          </div>
+          <div class="form-group">
+            <label for="so-nguoi-toi-da">Số người tối đa</label>
+            <input type="number" id="so-nguoi-toi-da" min="1" max="10" placeholder="Ví dụ: 2">
+          </div>
+          <div class="form-group">
+            <label for="mo-ta-loai-phong">Mô tả</label>
+            <textarea id="mo-ta-loai-phong" placeholder="Mô tả loại phòng..."></textarea>
+          </div>
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary modal-close" id="btn-cancel-room-type">Hủy</button>
+        <button class="btn btn-primary" id="btn-save-room-type">Lưu</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="../js/api.js" defer></script>
+  <script src="../js/quan-tri/Blqh_sidebar.js" defer></script>
+  <script src="../js/quan-tri/Blqh_loai-phong.js" defer></script>
+</body>
+</html>

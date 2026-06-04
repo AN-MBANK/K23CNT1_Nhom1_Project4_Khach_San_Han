@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Theo dõi các đặt phòng đang chờ xác nhận hoặc đang diễn ra tại HAN Hotel">
+    <title>Theo Dõi Lịch Đặt - HAN Hotel</title>
+    <link rel="stylesheet" href="../css/reset.css">
+    <link rel="stylesheet" href="../css/Ntd_header.css">
+    <link rel="stylesheet" href="../css/Ntd_footer.css">
+    <link rel="stylesheet" href="../css/Ntd_tai-khoan.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- ========== HEADER ========== -->
+    <header class="header" id="header">
+        <div class="header-container container">
+            <a href="Ntd_index.html" class="header-logo">
+                <span class="header-logo-icon">★</span>
+                <span class="header-logo-text">HAN <span class="header-logo-accent">Hotel</span></span>
+            </a>
+            <nav class="header-nav" id="mainNav">
+                <a href="Ntd_index.html" class="header-nav-item">Trang chủ</a>
+                <a href="Ntd_phong.html" class="header-nav-item">Phòng</a>
+                <a href="Ntd_dich-vu.html" class="header-nav-item">Dịch vụ</a>
+                <a href="Ntd_lien-he.html" class="header-nav-item">Liên hệ</a>
+            </nav>
+            <div class="header-actions">
+                <a href="Ntd_dang-nhap.html" class="btn btn-outline">Đăng nhập</a>
+                <a href="Ntd_dang-ky.html" class="btn btn-primary">Đăng ký</a>
+            </div>
+            <button class="header-mobile-toggle" id="mobileToggle" aria-label="Mở menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        <div class="mobile-menu-overlay" id="mobileOverlay"></div>
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="Ntd_index.html" class="mobile-menu-link">Trang chủ</a>
+            <a href="Ntd_phong.html" class="mobile-menu-link">Phòng</a>
+            <a href="Ntd_dich-vu.html" class="mobile-menu-link">Dịch vụ</a>
+            <a href="Ntd_lien-he.html" class="mobile-menu-link">Liên hệ</a>
+            <div class="mobile-menu-actions">
+                <a href="Ntd_dang-nhap.html" class="btn btn-outline btn-block">Đăng nhập</a>
+                <a href="Ntd_dang-ky.html" class="btn btn-primary btn-block">Đăng ký</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ========== MAIN CONTENT ========== -->
+    <main class="profile-page section-padding">
+        <div class="container">
+            <!-- Breadcrumb -->
+            <nav class="profile-breadcrumb" style="margin-bottom:24px;">
+                <a href="Ntd_tai-khoan.html">Tài khoản</a> &rsaquo; Theo dõi lịch đặt
+            </nav>
+
+            <!-- Page Title -->
+            <div class="profile-section-header" style="margin-bottom:24px;">
+                <h1 class="profile-section-title" style="font-size:1.6rem;">⏰ Theo dõi lịch đặt</h1>
+            </div>
+            <p style="color:var(--text-lighter);font-size:0.9rem;margin-bottom:24px;">Các đặt phòng đang chờ xác nhận hoặc đang diễn ra</p>
+
+            <!-- Tracking List -->
+            <div id="trackingList" class="profile-tracking-list">
+                <div style="text-align:center;padding:40px;color:var(--text-lighter);">
+                    <p>Đang tải dữ liệu...</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span class="footer-logo-icon">★</span>
+                        <span class="footer-logo-text">HAN <span>Hotel</span></span>
+                    </div>
+                    <p class="footer-desc">Khách sạn 5 sao hàng đầu tại trung tâm TP.HCM với dịch vụ đẳng cấp quốc tế và không gian sang trọng.</p>
+                    <div class="footer-social">
+                        <a href="#" class="footer-social-link" aria-label="Facebook">f</a>
+                        <a href="#" class="footer-social-link" aria-label="Instagram">in</a>
+                        <a href="#" class="footer-social-link" aria-label="YouTube">yt</a>
+                        <a href="#" class="footer-social-link" aria-label="Twitter">tw</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Khám phá</h4>
+                    <ul class="footer-links">
+                        <li><a href="Ntd_index.html" class="footer-link">Trang chủ</a></li>
+                        <li><a href="Ntd_phong.html" class="footer-link">Phòng nghỉ</a></li>
+                        <li><a href="Ntd_dich-vu.html" class="footer-link">Dịch vụ</a></li>
+                        <li><a href="Ntd_lien-he.html" class="footer-link">Liên hệ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Dịch vụ</h4>
+                    <ul class="footer-links">
+                        <li><a href="Ntd_dich-vu.html" class="footer-link">Nhà hàng</a></li>
+                        <li><a href="Ntd_dich-vu.html" class="footer-link">Spa & Massage</a></li>
+                        <li><a href="Ntd_dich-vu.html" class="footer-link">Hồ bơi</a></li>
+                        <li><a href="Ntd_dich-vu.html" class="footer-link">Gym & Fitness</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Liên hệ</h4>
+                    <div class="footer-contact">
+                        <p class="footer-contact-item"><span class="footer-contact-icon">📍</span> 123 Nguyễn Huệ, Q.1, TP.HCM</p>
+                        <p class="footer-contact-item"><span class="footer-contact-icon">📞</span> 028 1234 5678</p>
+                        <p class="footer-contact-item"><span class="footer-contact-icon">✉️</span> info@hanhotel.vn</p>
+                        <p class="footer-contact-item"><span class="footer-contact-icon">🕐</span> 24/7 – Luôn sẵn sàng phục vụ</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 HAN Hotel. Tất cả quyền được bảo lưu.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========== SCRIPTS ========== -->
+    <script src="../js/api.js"></script>
+    <script src="../js/khach-hang/Ntd_header.js" defer></script>
+    <script src="../js/khach-hang/Ntd_footer.js" defer></script>
+    <script src="../js/khach-hang/Ntd_theo-doi.js" defer></script>
+</body>
+</html>

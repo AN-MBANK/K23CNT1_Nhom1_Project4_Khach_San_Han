@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quản lý hóa đơn - HAN Hotel Admin</title>
+  <link rel="stylesheet" href="../css/reset.css">
+  <link rel="stylesheet" href="../css/Blqh_sidebar.css">
+  <link rel="stylesheet" href="../css/Blqh_quan-tri.css">
+</head>
+<body>
+  <button class="sidebar-toggle" aria-label="Menu">☰</button>
+  <div class="sidebar-overlay"></div>
+
+  <aside class="sidebar">
+    <div class="sidebar-logo">
+      <a href="Blqh_index.html">HAN Hotel <span>Admin Panel</span></a>
+    </div>
+    <nav class="sidebar-menu">
+      <a href="Blqh_index.html" class="menu-item">📊 Dashboard</a>
+      <a href="Blqh_phong.html" class="menu-item">🏨 Phòng</a>
+      <a href="Blqh_loai-phong.html" class="menu-item">🏷️ Loại phòng</a>
+      <a href="Blqh_dat-phong.html" class="menu-item">📋 Đặt phòng</a>
+      <a href="Blqh_khach-hang.html" class="menu-item">👥 Khách hàng</a>
+      <a href="Blqh_nhan-vien.html" class="menu-item">👨‍💼 Nhân viên</a>
+      <a href="Blqh_dich-vu.html" class="menu-item">🛎️ Dịch vụ</a>
+      <a href="Blqh_khuyen-mai.html" class="menu-item">🎁 Khuyến mãi</a>
+      <a href="Blqh_hoa-don.html" class="menu-item active">🧾 Hóa đơn</a>
+      <a href="Blqh_danh-gia.html" class="menu-item">⭐ Đánh giá</a>
+    </nav>
+    <div class="sidebar-user">
+      <span>👤 Admin</span>
+      <a href="Blqh_dang-nhap.html">Đăng xuất</a>
+    </div>
+  </aside>
+
+  <main class="admin-content">
+    <div class="top-bar">
+      <h1>🧾 Quản lý hóa đơn</h1>
+      <div class="top-bar-actions">
+        <input type="text" placeholder="Tìm kiếm hóa đơn...">
+        <button class="notification-btn" aria-label="Thông báo">🔔</button>
+        <div class="user-avatar">A</div>
+      </div>
+    </div>
+
+    <div class="page-content">
+      <!-- Page Header -->
+      <div class="page-header">
+        <div></div>
+        <button class="btn btn-primary" id="open-add-invoice">+ Lập hóa đơn</button>
+      </div>
+
+      <!-- Invoices Table -->
+      <div class="table-container">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>STT</th>
+              <th>Mã HĐ</th>
+              <th>Mã đặt phòng</th>
+              <th>Khách hàng</th>
+              <th>Ngày lập</th>
+              <th>Tiền phòng</th>
+              <th>Tiền DV</th>
+              <th>Giảm giá</th>
+              <th>Thành tiền</th>
+              <th>TT thanh toán</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- Loaded by JS -->
+          </tbody>
+        </table>
+        <div class="pagination">
+          <button>«</button>
+          <button class="active">1</button>
+          <button>»</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Add Invoice Modal -->
+  <div class="modal-overlay" id="invoice-modal">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 id="modal-title-invoice">Lập hóa đơn mới</h2>
+        <button class="modal-close">✕</button>
+      </div>
+      <div class="modal-body">
+        <form id="invoice-form">
+          <div class="form-group">
+            <label for="ma-dat-phong">Mã đặt phòng</label>
+            <select id="ma-dat-phong">
+              <option value="">-- Chọn đặt phòng --</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="ma-nhan-vien">Nhân viên lập</label>
+            <select id="ma-nhan-vien">
+              <option value="">-- Chọn nhân viên --</option>
+            </select>
+          </div>
+          <div class="two-col">
+            <div class="form-group">
+              <label for="tong-tien-phong">Tiền phòng (VNĐ)</label>
+              <input type="number" id="tong-tien-phong" placeholder="0" min="0">
+            </div>
+            <div class="form-group">
+              <label for="tong-tien-dv">Tiền dịch vụ (VNĐ)</label>
+              <input type="number" id="tong-tien-dv" placeholder="0" min="0">
+            </div>
+          </div>
+          <div class="two-col">
+            <div class="form-group">
+              <label for="tong-tien-giam">Giảm giá (VNĐ)</label>
+              <input type="number" id="tong-tien-giam" placeholder="0" min="0">
+            </div>
+            <div class="form-group">
+              <label for="thanh-tien">Thành tiền (VNĐ)</label>
+              <input type="number" id="thanh-tien" placeholder="0" min="0">
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="hinh-thuc-tt">Hình thức thanh toán</label>
+            <select id="hinh-thuc-tt">
+              <option value="Tiền mặt">Tiền mặt</option>
+              <option value="Chuyển khoản">Chuyển khoản</option>
+              <option value="Thẻ">Thẻ</option>
+              <option value="Thanh toán online">Thanh toán online</option>
+            </select>
+          </div>
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary modal-close">Hủy</button>
+        <button class="btn btn-primary" id="btn-save-invoice">Lưu</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="../js/api.js" defer></script>
+    <script src="../js/quan-tri/Blqh_sidebar.js" defer></script>
+    <script src="../js/quan-tri/Blqh_hoa-don.js" defer></script>
+</body>
+</html>

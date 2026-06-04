@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quản lý phòng - HAN Hotel Admin</title>
+  <link rel="stylesheet" href="../css/reset.css">
+  <link rel="stylesheet" href="../css/Blqh_sidebar.css">
+  <link rel="stylesheet" href="../css/Blqh_quan-tri.css">
+</head>
+<body>
+  <button class="sidebar-toggle" aria-label="Menu">☰</button>
+  <div class="sidebar-overlay"></div>
+
+  <aside class="sidebar">
+    <div class="sidebar-logo">
+      <a href="Blqh_index.html">HAN Hotel <span>Admin Panel</span></a>
+    </div>
+    <nav class="sidebar-menu">
+      <a href="Blqh_index.html" class="menu-item">📊 Dashboard</a>
+      <a href="Blqh_phong.html" class="menu-item active">🏨 Phòng</a>
+      <a href="Blqh_loai-phong.html" class="menu-item">🏷️ Loại phòng</a>
+      <a href="Blqh_dat-phong.html" class="menu-item">📋 Đặt phòng</a>
+      <a href="Blqh_khach-hang.html" class="menu-item">👥 Khách hàng</a>
+      <a href="Blqh_nhan-vien.html" class="menu-item">👨‍💼 Nhân viên</a>
+      <a href="Blqh_dich-vu.html" class="menu-item">🛎️ Dịch vụ</a>
+      <a href="Blqh_khuyen-mai.html" class="menu-item">🎁 Khuyến mãi</a>
+      <a href="Blqh_hoa-don.html" class="menu-item">🧾 Hóa đơn</a>
+      <a href="Blqh_danh-gia.html" class="menu-item">⭐ Đánh giá</a>
+    </nav>
+    <div class="sidebar-user">
+      <span>👤 Admin</span>
+      <a href="Blqh_dang-nhap.html">Đăng xuất</a>
+    </div>
+  </aside>
+
+  <main class="admin-content">
+    <div class="top-bar">
+      <h1>🏨 Quản lý phòng</h1>
+      <div class="top-bar-actions">
+        <input type="text" id="room-search-input" placeholder="Tìm kiếm phòng...">
+        <button class="notification-btn" aria-label="Thông báo">🔔</button>
+        <div class="user-avatar">A</div>
+      </div>
+    </div>
+
+    <div class="page-content">
+      <!-- Page Header -->
+      <div class="page-header">
+        <div></div>
+        <button class="btn btn-primary" id="open-add-room">+ Thêm phòng</button>
+      </div>
+
+      <!-- Filter Bar -->
+      <div class="filter-bar">
+        <select id="filter-loai-phong">
+          <option value="">Tất cả loại phòng</option>
+          <!-- Populated dynamically from API -->
+        </select>
+        <select id="filter-tang">
+          <option value="">Tất cả tầng</option>
+          <option value="1">Tầng 1</option>
+          <option value="2">Tầng 2</option>
+          <option value="3">Tầng 3</option>
+          <option value="4">Tầng 4</option>
+          <option value="5">Tầng 5</option>
+        </select>
+        <select id="filter-trang-thai">
+          <option value="">Tất cả trạng thái</option>
+          <option value="Trống">Trống</option>
+          <option value="Đang sử dụng">Đang sử dụng</option>
+          <option value="Đã đặt">Đã đặt</option>
+          <option value="Đang bảo trì">Đang bảo trì</option>
+        </select>
+      </div>
+
+      <!-- Room Table -->
+      <div class="table-container">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>STT</th>
+              <th>Số phòng</th>
+              <th>Loại phòng</th>
+              <th>Tầng</th>
+              <th>Trạng thái</th>
+              <th>Ghi chú</th>
+              <th>Hành động</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td><strong>101</strong></td>
+              <td>Standard</td>
+              <td>1</td>
+              <td><span class="badge badge-green">Trống</span></td>
+              <td>-</td>
+              <td class="action-buttons">
+                <button class="btn btn-edit btn-edit-room">Sửa</button>
+                <button class="btn btn-delete btn-delete-room">Xóa</button>
+              </td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td><strong>102</strong></td>
+              <td>Standard</td>
+              <td>1</td>
+              <td><span class="badge badge-blue">Đang sử dụng</span></td>
+              <td>Khách check-in 14/06</td>
+              <td class="action-buttons">
+                <button class="btn btn-edit btn-edit-room">Sửa</button>
+                <button class="btn btn-delete btn-delete-room">Xóa</button>
+              </td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td><strong>103</strong></td>
+              <td>Standard</td>
+              <td>1</td>
+              <td><span class="badge badge-yellow">Đã đặt</span></td>
+              <td>Check-in 16/06</td>
+              <td class="action-buttons">
+                <button class="btn btn-edit btn-edit-room">Sửa</button>
+                <button class="btn btn-delete btn-delete-room">Xóa</button>
+              </td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td><strong>201</strong></td>
+              <td>Superior</td>
+              <td>2</td>
+              <td><span class="badge badge-blue">Đang sử dụng</span></td>
+              <td>Khách VIP</td>
+              <td class="action-buttons">
+                <button class="btn btn-edit btn-edit-room">Sửa</button>
+                <button class="btn btn-delete btn-delete-room">Xóa</button>
+              </td>
+            </tr>
+            <tr>
+              <td>5</td>
+              <td><strong>202</strong></td>
+              <td>Superior</td>
+              <td>2</td>
+              <td><span class="badge badge-green">Trống</span></td>
+              <td>-</td>
+              <td class="action-buttons">
+                <button class="btn btn-edit btn-edit-room">Sửa</button>
+                <button class="btn btn-delete btn-delete-room">Xóa</button>
+              </td>
+            </tr>
+            <tr>
+              <td>6</td>
+              <td><strong>301</strong></td>
+              <td>Deluxe</td>
+              <td>3</td>
+              <td><span class="badge badge-red">Đang bảo trì</span></td>
+              <td>Sửa chữa điều hòa</td>
+              <td class="action-buttons">
+                <button class="btn btn-edit btn-edit-room">Sửa</button>
+                <button class="btn btn-delete btn-delete-room">Xóa</button>
+              </td>
+            </tr>
+            <tr>
+              <td>7</td>
+              <td><strong>302</strong></td>
+              <td>Deluxe</td>
+              <td>3</td>
+              <td><span class="badge badge-green">Trống</span></td>
+              <td>-</td>
+              <td class="action-buttons">
+                <button class="btn btn-edit btn-edit-room">Sửa</button>
+                <button class="btn btn-delete btn-delete-room">Xóa</button>
+              </td>
+            </tr>
+            <tr>
+              <td>8</td>
+              <td><strong>303</strong></td>
+              <td>Deluxe</td>
+              <td>3</td>
+              <td><span class="badge badge-yellow">Đã đặt</span></td>
+              <td>Check-in 17/06</td>
+              <td class="action-buttons">
+                <button class="btn btn-edit btn-edit-room">Sửa</button>
+                <button class="btn btn-delete btn-delete-room">Xóa</button>
+              </td>
+            </tr>
+            <tr>
+              <td>9</td>
+              <td><strong>401</strong></td>
+              <td>Superior</td>
+              <td>4</td>
+              <td><span class="badge badge-blue">Đang sử dụng</span></td>
+              <td>-</td>
+              <td class="action-buttons">
+                <button class="btn btn-edit btn-edit-room">Sửa</button>
+                <button class="btn btn-delete btn-delete-room">Xóa</button>
+              </td>
+            </tr>
+            <tr>
+              <td>10</td>
+              <td><strong>501</strong></td>
+              <td>Suite</td>
+              <td>5</td>
+              <td><span class="badge badge-green">Trống</span></td>
+              <td>View biển</td>
+              <td class="action-buttons">
+                <button class="btn btn-edit btn-edit-room">Sửa</button>
+                <button class="btn btn-delete btn-delete-room">Xóa</button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="pagination">
+          <button>«</button>
+          <button class="active">1</button>
+          <button>2</button>
+          <button>3</button>
+          <button>...</button>
+          <button>12</button>
+          <button>»</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Add/Edit Room Modal -->
+  <div class="modal-overlay" id="room-modal">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 id="modal-title">Thêm phòng mới</h2>
+        <button class="modal-close">✕</button>
+      </div>
+      <div class="modal-body">
+        <form id="room-form">
+          <div class="form-group">
+            <label for="so-phong">Số phòng</label>
+            <input type="text" id="so-phong" placeholder="Ví dụ: 101">
+          </div>
+          <div class="form-group">
+            <label for="loai-phong">Loại phòng</label>
+            <select id="loai-phong">
+              <option value="">Chọn loại phòng</option>
+              <!-- Populated dynamically from API -->
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="tang">Tầng</label>
+            <input type="number" id="tang" min="1" max="10" placeholder="Ví dụ: 1">
+          </div>
+          <div class="form-group">
+            <label for="trang-thai">Trạng thái</label>
+            <select id="trang-thai">
+              <option value="Trống">Trống</option>
+              <option value="Đang sử dụng">Đang sử dụng</option>
+              <option value="Đã đặt">Đã đặt</option>
+              <option value="Đang bảo trì">Đang bảo trì</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="ghi-chu">Ghi chú</label>
+            <textarea id="ghi-chu" placeholder="Ghi chú thêm..."></textarea>
+          </div>
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary modal-close" id="btn-cancel-room">Hủy</button>
+        <button class="btn btn-primary" id="btn-save-room">Lưu</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="../js/api.js" defer></script>
+    <script src="../js/quan-tri/Blqh_sidebar.js" defer></script>
+    <script src="../js/quan-tri/Blqh_phong.js" defer></script>
+</body>
+</html>

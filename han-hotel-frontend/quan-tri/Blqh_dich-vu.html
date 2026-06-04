@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quản lý dịch vụ - HAN Hotel Admin</title>
+  <link rel="stylesheet" href="../css/reset.css">
+  <link rel="stylesheet" href="../css/Blqh_sidebar.css">
+  <link rel="stylesheet" href="../css/Blqh_quan-tri.css">
+</head>
+<body>
+  <button class="sidebar-toggle" aria-label="Menu">☰</button>
+  <div class="sidebar-overlay"></div>
+
+  <aside class="sidebar">
+    <div class="sidebar-logo">
+      <a href="Blqh_index.html">HAN Hotel <span>Admin Panel</span></a>
+    </div>
+    <nav class="sidebar-menu">
+      <a href="Blqh_index.html" class="menu-item">📊 Dashboard</a>
+      <a href="Blqh_phong.html" class="menu-item">🏨 Phòng</a>
+      <a href="Blqh_loai-phong.html" class="menu-item">🏷️ Loại phòng</a>
+      <a href="Blqh_dat-phong.html" class="menu-item">📋 Đặt phòng</a>
+      <a href="Blqh_khach-hang.html" class="menu-item">👥 Khách hàng</a>
+      <a href="Blqh_nhan-vien.html" class="menu-item">👨‍💼 Nhân viên</a>
+      <a href="Blqh_dich-vu.html" class="menu-item active">🛎️ Dịch vụ</a>
+      <a href="Blqh_khuyen-mai.html" class="menu-item">🎁 Khuyến mãi</a>
+      <a href="Blqh_hoa-don.html" class="menu-item">🧾 Hóa đơn</a>
+      <a href="Blqh_danh-gia.html" class="menu-item">⭐ Đánh giá</a>
+    </nav>
+    <div class="sidebar-user">
+      <span>👤 Admin</span>
+      <a href="Blqh_dang-nhap.html">Đăng xuất</a>
+    </div>
+  </aside>
+
+  <main class="admin-content">
+    <div class="top-bar">
+      <h1>🛎️ Quản lý dịch vụ</h1>
+      <div class="top-bar-actions">
+        <input type="text" placeholder="Tìm kiếm dịch vụ...">
+        <button class="notification-btn" aria-label="Thông báo">🔔</button>
+        <div class="user-avatar">A</div>
+      </div>
+    </div>
+
+    <div class="page-content">
+      <!-- Page Header -->
+      <div class="page-header">
+        <div></div>
+        <button class="btn btn-primary" id="open-add-service">+ Thêm dịch vụ</button>
+      </div>
+
+      <!-- Services Table -->
+      <div class="table-container">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>STT</th>
+              <th>Tên dịch vụ</th>
+              <th>Đơn giá</th>
+              <th>Đơn vị tính</th>
+              <th>Mô tả</th>
+              <th>Hành động</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td><strong>🍽️ Nhà hàng</strong></td>
+              <td>150.000đ</td>
+              <td>Người/bữa</td>
+              <td>Buffet sáng, trưa, tối với các món Á-Âu cao cấp</td>
+              <td class="action-buttons">
+                <button class="btn btn-edit btn-edit-service">Sửa</button>
+                <button class="btn btn-delete btn-delete-service">Xóa</button>
+              </td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td><strong>💆 Spa & Massage</strong></td>
+              <td>500.000đ</td>
+              <td>Lượt/60 phút</td>
+              <td>Massage trị liệu toàn thân, chăm sóc da mặt và body</td>
+              <td class="action-buttons">
+                <button class="btn btn-edit btn-edit-service">Sửa</button>
+                <button class="btn btn-delete btn-delete-service">Xóa</button>
+              </td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td><strong>🏊 Hồ bơi</strong></td>
+              <td>100.000đ</td>
+              <td>Người/lượt</td>
+              <td>Hồ bơi ngoài trời, nước mặn, view thành phố</td>
+              <td class="action-buttons">
+                <button class="btn btn-edit btn-edit-service">Sửa</button>
+                <button class="btn btn-delete btn-delete-service">Xóa</button>
+              </td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td><strong>🏋️ Gym & Fitness</strong></td>
+              <td>80.000đ</td>
+              <td>Người/lượt</td>
+              <td>Phòng tập hiện đại với máy móc đa năng, huấn luyện viên riêng</td>
+              <td class="action-buttons">
+                <button class="btn btn-edit btn-edit-service">Sửa</button>
+                <button class="btn btn-delete btn-delete-service">Xóa</button>
+              </td>
+            </tr>
+            <tr>
+              <td>5</td>
+              <td><strong>🏢 Phòng họp</strong></td>
+              <td>2.000.000đ</td>
+              <td>Phòng/giờ</td>
+              <td>Phòng họp 50 chỗ, trang bị projector, micro, điều hòa</td>
+              <td class="action-buttons">
+                <button class="btn btn-edit btn-edit-service">Sửa</button>
+                <button class="btn btn-delete btn-delete-service">Xóa</button>
+              </td>
+            </tr>
+            <tr>
+              <td>6</td>
+              <td><strong>🚗 Xe đưa đón</strong></td>
+              <td>500.000đ</td>
+              <td>Chuyến</td>
+              <td>Dịch vụ đưa đón sân bay, xe sedan 4 chỗ và xe 7 chỗ</td>
+              <td class="action-buttons">
+                <button class="btn btn-edit btn-edit-service">Sửa</button>
+                <button class="btn btn-delete btn-delete-service">Xóa</button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="pagination">
+          <button>«</button>
+          <button class="active">1</button>
+          <button>»</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Add/Edit Service Modal -->
+  <div class="modal-overlay" id="service-modal">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 id="modal-title-service">Thêm dịch vụ mới</h2>
+        <button class="modal-close">✕</button>
+      </div>
+      <div class="modal-body">
+        <form id="service-form">
+          <div class="form-group">
+            <label for="ten-dich-vu">Tên dịch vụ</label>
+            <input type="text" id="ten-dich-vu" placeholder="Ví dụ: Spa & Massage">
+          </div>
+          <div class="two-col">
+            <div class="form-group">
+              <label for="don-gia-dv">Đơn giá (VNĐ)</label>
+              <input type="number" id="don-gia-dv" placeholder="Ví dụ: 500000">
+            </div>
+            <div class="form-group">
+              <label for="don-vi-tinh">Đơn vị tính</label>
+              <select id="don-vi-tinh">
+                <option value="">-- Chọn đơn vị --</option>
+                <option value="lần">Lần</option>
+                <option value="người">Người</option>
+                <option value="ngày">Ngày</option>
+                <option value="lượt">Lượt</option>
+                <option value="suất">Suất</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="mo-ta-dv">Mô tả</label>
+            <textarea id="mo-ta-dv" placeholder="Mô tả dịch vụ..."></textarea>
+          </div>
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary modal-close">Hủy</button>
+        <button class="btn btn-primary" id="btn-save-service">Lưu</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="../js/api.js" defer></script>
+    <script src="../js/quan-tri/Blqh_sidebar.js" defer></script>
+    <script src="../js/quan-tri/Blqh_dich-vu.js" defer></script>
+</body>
+</html>

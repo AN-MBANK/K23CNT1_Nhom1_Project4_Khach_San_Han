@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quản lý nhân viên - HAN Hotel Admin</title>
+  <link rel="stylesheet" href="../css/reset.css">
+  <link rel="stylesheet" href="../css/Blqh_sidebar.css">
+  <link rel="stylesheet" href="../css/Blqh_quan-tri.css">
+</head>
+<body>
+  <button class="sidebar-toggle" aria-label="Menu">☰</button>
+  <div class="sidebar-overlay"></div>
+
+  <aside class="sidebar">
+    <div class="sidebar-logo">
+      <a href="Blqh_index.html">HAN Hotel <span>Admin Panel</span></a>
+    </div>
+    <nav class="sidebar-menu">
+      <a href="Blqh_index.html" class="menu-item">📊 Dashboard</a>
+      <a href="Blqh_phong.html" class="menu-item">🏨 Phòng</a>
+      <a href="Blqh_loai-phong.html" class="menu-item">🏷️ Loại phòng</a>
+      <a href="Blqh_dat-phong.html" class="menu-item">📋 Đặt phòng</a>
+      <a href="Blqh_khach-hang.html" class="menu-item">👥 Khách hàng</a>
+      <a href="Blqh_nhan-vien.html" class="menu-item active">👨‍💼 Nhân viên</a>
+      <a href="Blqh_dich-vu.html" class="menu-item">🛎️ Dịch vụ</a>
+      <a href="Blqh_khuyen-mai.html" class="menu-item">🎁 Khuyến mãi</a>
+      <a href="Blqh_hoa-don.html" class="menu-item">🧾 Hóa đơn</a>
+      <a href="Blqh_danh-gia.html" class="menu-item">⭐ Đánh giá</a>
+    </nav>
+    <div class="sidebar-user">
+      <span>👤 Admin</span>
+      <a href="Blqh_dang-nhap.html">Đăng xuất</a>
+    </div>
+  </aside>
+
+  <main class="admin-content">
+    <div class="top-bar">
+      <h1>👨‍💼 Quản lý nhân viên</h1>
+      <div class="top-bar-actions">
+        <input type="text" placeholder="Tìm kiếm nhân viên..." id="staff-search-input">
+        <button class="notification-btn" aria-label="Thông báo">🔔</button>
+        <div class="user-avatar">A</div>
+      </div>
+    </div>
+
+    <div class="page-content">
+      <!-- Page Header -->
+      <div class="page-header">
+        <h2 id="staff-count" style="font-size: 14px; color: #64748b;">Tổng số: <strong>0</strong> nhân viên</h2>
+        <button class="btn btn-primary" id="open-add-staff">+ Thêm nhân viên</button>
+      </div>
+
+      <!-- Staff Table -->
+      <div class="table-container">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>STT</th>
+              <th>Mã NV</th>
+              <th>Họ tên</th>
+              <th>Giới tính</th>
+              <th>Chức vụ</th>
+              <th>SĐT</th>
+              <th>Lương</th>
+              <th>Hành động</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td colspan="8">Đang tải...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <!-- Add/Edit Staff Modal -->
+  <div class="modal-overlay" id="staff-modal">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 id="modal-title-staff">Thêm nhân viên mới</h2>
+        <button class="modal-close">✕</button>
+      </div>
+      <div class="modal-body">
+        <form id="staff-form">
+          <div class="two-col">
+            <div class="form-group">
+              <label for="nv-hoten">Họ tên <span style="color:red">*</span></label>
+              <input type="text" id="nv-hoten" placeholder="Họ và tên đầy đủ" required>
+            </div>
+            <div class="form-group">
+              <label for="nv-ngaysinh">Ngày sinh</label>
+              <input type="date" id="nv-ngaysinh">
+            </div>
+          </div>
+          <div class="two-col">
+            <div class="form-group">
+              <label for="nv-gioitinh">Giới tính</label>
+              <select id="nv-gioitinh">
+                <option value="Nam">Nam</option>
+                <option value="Nữ">Nữ</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="nv-chucvu">Chức vụ</label>
+              <select id="nv-chucvu">
+                <option value="">Chọn chức vụ</option>
+                <option value="Quản lý">Quản lý</option>
+                <option value="Lễ tân">Lễ tân</option>
+                <option value="Buồng phòng">Buồng phòng</option>
+                <option value="Tạp vụ">Tạp vụ</option>
+              </select>
+            </div>
+          </div>
+          <div class="two-col">
+            <div class="form-group">
+              <label for="nv-sdt">Số điện thoại</label>
+              <input type="text" id="nv-sdt" placeholder="Số điện thoại">
+            </div>
+            <div class="form-group">
+              <label for="nv-email">Email</label>
+              <input type="email" id="nv-email" placeholder="email@example.com">
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="nv-diachi">Địa chỉ</label>
+            <input type="text" id="nv-diachi" placeholder="Địa chỉ">
+          </div>
+          <div class="form-group">
+            <label for="nv-luong">Lương (VNĐ)</label>
+            <input type="number" id="nv-luong" placeholder="Ví dụ: 8000000">
+          </div>
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary modal-close">Hủy</button>
+        <button class="btn btn-primary" id="btn-save-staff">Lưu</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="../js/api.js" defer></script>
+    <script src="../js/quan-tri/Blqh_sidebar.js" defer></script>
+    <script src="../js/quan-tri/Blqh_nhan-vien.js" defer></script>
+</body>
+</html>

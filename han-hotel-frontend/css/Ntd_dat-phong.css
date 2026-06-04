@@ -1,0 +1,686 @@
+/* ============================================
+   HAN Hotel - Booking Form Page (Đặt phòng)
+   ============================================ */
+
+.booking-page {
+  padding-top: 90px;
+  min-height: 100vh;
+  background: var(--bg-alt);
+}
+
+/* ===== Page Header ===== */
+.booking-page-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.booking-page-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--dark);
+  margin-bottom: 8px;
+}
+
+.booking-page-desc {
+  font-size: 1rem;
+  color: var(--text-light);
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+/* ===== Step Indicator ===== */
+.booking-steps {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  padding: 30px 20px;
+  max-width: 700px;
+  margin: 0 auto 30px;
+}
+
+.booking-step {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.booking-step-number {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--border);
+  color: var(--text-lighter);
+  font-size: 0.85rem;
+  font-weight: 700;
+  transition: var(--transition);
+  flex-shrink: 0;
+}
+
+.booking-step-label {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--text-lighter);
+  transition: var(--transition);
+}
+
+/* Active step — supports both BEM modifier (.booking-step--active) and class (.booking-step.active) */
+.booking-step.active .booking-step-number,
+.booking-step--active .booking-step-number {
+  background: var(--primary);
+  color: #ffffff;
+}
+
+.booking-step.active .booking-step-label,
+.booking-step--active .booking-step-label {
+  color: var(--primary-dark);
+  font-weight: 600;
+}
+
+.booking-step.completed .booking-step-number {
+  background: var(--success);
+  color: #ffffff;
+}
+
+.booking-step.completed .booking-step-label {
+  color: var(--success);
+}
+
+.booking-step-line {
+  width: 60px;
+  height: 2px;
+  background: var(--border);
+  margin: 0 12px;
+  flex-shrink: 0;
+}
+
+.booking-step-line.active {
+  background: var(--primary);
+}
+
+.booking-step-line.completed {
+  background: var(--success);
+}
+
+/* ===== Main Booking Layout ===== */
+.booking-content,
+.booking-grid {
+  display: grid;
+  grid-template-columns: 1fr 400px;
+  gap: 30px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px 40px;
+  align-items: start;
+}
+
+/* ===== Booking Form ===== */
+.booking-form-card,
+.booking-form-wrapper {
+  background: var(--bg);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  padding: 30px;
+}
+
+/* The <form> element itself */
+.booking-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.booking-form-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--dark);
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 2px solid var(--border-light);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.booking-form-title-icon {
+  width: 36px;
+  height: 36px;
+  background: rgba(200, 169, 81, 0.1);
+  border-radius: var(--radius);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary);
+  font-size: 1.1rem;
+}
+
+.booking-form-section {
+  margin-bottom: 28px;
+}
+
+.booking-form-section-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--dark);
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Section number badge inside <legend> */
+.section-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: #ffffff;
+  font-size: 0.8rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.booking-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.booking-form-group {
+  margin-bottom: 0;
+}
+
+.booking-form-group.full-width {
+  grid-column: span 2;
+}
+
+.booking-form-label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 6px;
+}
+
+.booking-form-label .required {
+  color: var(--danger);
+}
+
+.booking-form-input,
+.booking-form-select,
+.booking-form-textarea {
+  width: 100%;
+  padding: 12px 16px;
+  font-size: 0.95rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--bg);
+  color: var(--text);
+  transition: var(--transition);
+}
+
+.booking-form-input:focus,
+.booking-form-select:focus,
+.booking-form-textarea:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(200, 169, 81, 0.15);
+  outline: none;
+}
+
+.booking-form-input::placeholder,
+.booking-form-textarea::placeholder {
+  color: var(--text-lighter);
+}
+
+.booking-form-textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+/* ===== Confirm Info Section (Step 3) ===== */
+.booking-confirm-info {
+  background: var(--bg-alt);
+  border-radius: var(--radius);
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.confirm-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border-light);
+  font-size: 0.9rem;
+}
+
+.confirm-row:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.confirm-row:first-child {
+  padding-top: 0;
+}
+
+.confirm-label {
+  font-weight: 500;
+  color: var(--text-light);
+}
+
+.confirm-value {
+  font-weight: 600;
+  color: var(--dark);
+}
+
+/* ===== Payment Methods ===== */
+.booking-payment-methods {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.booking-payment-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.booking-payment-option:hover {
+  border-color: var(--primary-light);
+}
+
+.booking-payment-option.selected {
+  border-color: var(--primary);
+  background: rgba(200, 169, 81, 0.05);
+}
+
+.booking-payment-radio {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 2px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: var(--transition);
+}
+
+.booking-payment-option.selected .booking-payment-radio {
+  border-color: var(--primary);
+}
+
+.booking-payment-option.selected .booking-payment-radio::after {
+  content: '';
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--primary);
+}
+
+.booking-payment-icon {
+  font-size: 1.2rem;
+}
+
+.booking-payment-label {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--text);
+}
+
+.booking-payment-desc {
+  font-size: 0.8rem;
+  color: var(--text-lighter);
+}
+
+/* ===== Form Actions ===== */
+.booking-form-actions {
+  display: flex;
+  gap: 12px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border-light);
+}
+
+/* ===== Booking Summary Sidebar ===== */
+.booking-summary {
+  position: sticky;
+  top: 100px;
+  background: var(--bg);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+/* Inner card wrapper (used in HTML structure) */
+.booking-summary-card {
+  padding: 24px;
+}
+
+.booking-summary-room {
+  padding: 20px;
+  background: var(--bg-alt);
+}
+
+.booking-summary-room-image {
+  width: 100%;
+  height: 180px;
+  border-radius: var(--radius);
+  overflow: hidden;
+  margin-bottom: 12px;
+  background: var(--border-light);
+}
+
+.booking-summary-room-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.booking-summary-room-name {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--dark);
+  margin-bottom: 6px;
+}
+
+.booking-summary-room-type {
+  font-size: 0.85rem;
+  color: var(--text-light);
+}
+
+/* Summary room placeholder (shown before room is selected) */
+.summary-room-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 24px 16px;
+  text-align: center;
+  color: var(--text-lighter);
+  font-size: 0.9rem;
+}
+
+.summary-room-icon {
+  font-size: 2.5rem;
+  opacity: 0.6;
+}
+
+.summary-room-placeholder p {
+  margin: 0;
+}
+
+/* Summary dates section (used in HTML structure) */
+.booking-summary-dates {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--border-light);
+}
+
+/* Date item — supports both naming conventions */
+.booking-summary-date,
+.summary-date-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.9rem;
+}
+
+.booking-summary-date-label,
+.summary-date-label {
+  color: var(--text-lighter);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-weight: 500;
+}
+
+.booking-summary-date-value,
+.summary-date-value {
+  font-weight: 600;
+  color: var(--text);
+}
+
+/* Arrow between dates */
+.summary-date-arrow {
+  font-size: 1.2rem;
+  color: var(--text-lighter);
+  flex-shrink: 0;
+}
+
+.booking-summary-details {
+  padding: 20px;
+}
+
+.booking-summary-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--dark);
+  margin-bottom: 16px;
+}
+
+.booking-summary-nights {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border-light);
+  font-size: 0.9rem;
+  color: var(--text-light);
+  text-align: center;
+  font-weight: 500;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Summary pricing — supports both naming conventions */
+.booking-summary-price,
+.booking-summary-pricing {
+  padding: 16px 0 0;
+}
+
+/* Pricing row — supports both naming conventions */
+.booking-summary-price-row,
+.pricing-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+  color: var(--text-light);
+}
+
+.booking-summary-price-row .value,
+.pricing-row span:last-child {
+  font-weight: 500;
+  color: var(--text);
+}
+
+/* Discount row — supports both naming conventions */
+.booking-summary-price-discount,
+.pricing-row--discount {
+  color: var(--success);
+}
+
+.pricing-row--discount span:last-child {
+  color: var(--success);
+}
+
+/* Pricing divider line */
+.pricing-divider {
+  height: 1px;
+  background: var(--border);
+  margin: 12px 0;
+}
+
+/* Total row — supports both naming conventions */
+.booking-summary-price-total,
+.pricing-row--total {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 12px;
+  border-top: 2px solid var(--border);
+  margin-top: 8px;
+}
+
+.booking-summary-price-total .label,
+.pricing-row--total span:first-child {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--dark);
+}
+
+.booking-summary-price-total .value,
+.pricing-row--total span:last-child {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: var(--primary-dark);
+}
+
+.booking-summary-promo {
+  padding: 0 20px 20px;
+}
+
+.booking-summary-promo-input {
+  display: flex;
+  gap: 8px;
+}
+
+.booking-summary-promo-input input {
+  flex: 1;
+  padding: 10px 14px;
+  font-size: 0.85rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--bg);
+  color: var(--text);
+  transition: var(--transition);
+}
+
+.booking-summary-promo-input input:focus {
+  border-color: var(--primary);
+  outline: none;
+}
+
+.booking-summary-promo-input button {
+  padding: 10px 16px;
+  background: var(--primary);
+  color: #ffffff;
+  border: none;
+  border-radius: var(--radius);
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.booking-summary-promo-input button:hover {
+  background: var(--primary-dark);
+}
+
+.booking-summary-footer {
+  padding: 16px 20px;
+  background: var(--bg-alt);
+  border-top: 1px solid var(--border-light);
+}
+
+.booking-summary-cta {
+  width: 100%;
+  padding: 14px;
+  background: var(--primary);
+  color: #ffffff;
+  border: none;
+  border-radius: var(--radius);
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: var(--transition);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.booking-summary-cta:hover {
+  background: var(--primary-dark);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 16px rgba(200, 169, 81, 0.4);
+}
+
+.booking-summary-note {
+  font-size: 0.75rem;
+  color: var(--text-lighter);
+  text-align: center;
+  margin-top: 8px;
+  line-height: 1.6;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 992px) {
+  .booking-content,
+  .booking-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-summary {
+    position: static;
+    order: -1;
+  }
+
+  .booking-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-form-group.full-width {
+    grid-column: span 1;
+  }
+}
+
+@media (max-width: 768px) {
+  .booking-steps {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .booking-step-line {
+    width: 30px;
+  }
+
+  .booking-step-label {
+    display: none;
+  }
+
+  .booking-form-card,
+  .booking-form-wrapper {
+    padding: 20px;
+  }
+
+  .booking-form-actions {
+    flex-direction: column;
+  }
+
+  .booking-form-actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .booking-summary-dates {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .summary-date-arrow {
+    transform: rotate(90deg);
+  }
+}

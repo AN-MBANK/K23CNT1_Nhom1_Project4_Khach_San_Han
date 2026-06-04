@@ -1,0 +1,545 @@
+/* ============================================
+   HAN Hotel - Admin Dashboard
+   ============================================ */
+
+.dashboard-page {
+  animation: fadeIn 0.3s ease;
+}
+
+/* Dashboard Welcome */
+.dashboard-welcome {
+  margin-bottom: 24px;
+}
+
+.dashboard-welcome-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--dark);
+  margin-bottom: 4px;
+}
+
+.dashboard-welcome-subtitle {
+  font-size: 0.9rem;
+  color: var(--text-light);
+}
+
+/* Quick Actions */
+.dashboard-quick-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.dashboard-quick-action {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text);
+  cursor: pointer;
+  transition: var(--transition);
+  text-decoration: none;
+}
+
+.dashboard-quick-action:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+  background: rgba(200, 169, 81, 0.03);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow);
+}
+
+.dashboard-quick-action-icon {
+  font-size: 1rem;
+}
+
+/* Charts Section */
+.dashboard-charts {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.dashboard-chart-card {
+  background: var(--bg);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  transition: var(--transition);
+}
+
+.dashboard-chart-card:hover {
+  box-shadow: var(--shadow-lg);
+}
+
+.dashboard-chart-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 24px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.dashboard-chart-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--dark);
+}
+
+.dashboard-chart-actions {
+  display: flex;
+  gap: 6px;
+}
+
+.dashboard-chart-action-btn {
+  padding: 4px 12px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  background: var(--bg);
+  color: var(--text-light);
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.dashboard-chart-action-btn:hover,
+.dashboard-chart-action-btn.active {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #ffffff;
+}
+
+.dashboard-chart-body {
+  padding: 24px;
+}
+
+.dashboard-chart-placeholder {
+  width: 100%;
+  height: 280px;
+  background: var(--bg-alt);
+  border-radius: var(--radius);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: var(--text-lighter);
+}
+
+.dashboard-chart-placeholder-icon {
+  font-size: 2.5rem;
+  opacity: 0.4;
+}
+
+.dashboard-chart-placeholder-text {
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+/* Pie Chart Area */
+.dashboard-pie-chart {
+  height: 280px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+}
+
+.dashboard-pie-placeholder {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  background: conic-gradient(
+    var(--primary) 0deg 130deg,
+    var(--success) 130deg 220deg,
+    var(--info) 220deg 290deg,
+    var(--danger) 290deg 330deg,
+    var(--border) 330deg 360deg
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dashboard-pie-center {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background: var(--bg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.dashboard-pie-center .number {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--dark);
+}
+
+.dashboard-pie-center .label {
+  font-size: 0.7rem;
+  color: var(--text-lighter);
+}
+
+.dashboard-pie-legend {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.dashboard-pie-legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.8rem;
+  color: var(--text);
+}
+
+.dashboard-pie-legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.dashboard-pie-legend-value {
+  font-weight: 600;
+  margin-left: auto;
+  padding-left: 12px;
+}
+
+/* Recent Bookings Table */
+.dashboard-recent-bookings {
+  background: var(--bg);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  margin-bottom: 24px;
+}
+
+.dashboard-bookings-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 24px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.dashboard-bookings-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--dark);
+}
+
+.dashboard-bookings-link {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--primary-dark);
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.dashboard-bookings-link:hover {
+  color: var(--primary);
+}
+
+.dashboard-bookings-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.dashboard-bookings-table th {
+  padding: 12px 16px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-lighter);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  text-align: left;
+  background: var(--bg-alt);
+  white-space: nowrap;
+}
+
+.dashboard-bookings-table td {
+  padding: 12px 16px;
+  font-size: 0.85rem;
+  color: var(--text);
+  border-bottom: 1px solid var(--border-light);
+  white-space: nowrap;
+}
+
+.dashboard-bookings-table tr:hover td {
+  background: rgba(200, 169, 81, 0.02);
+}
+
+/* Room Status Overview */
+.dashboard-room-status {
+  background: var(--bg);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.dashboard-room-status-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--dark);
+  margin-bottom: 20px;
+}
+
+.dashboard-room-status-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+  gap: 12px;
+}
+
+.dashboard-room-card {
+  padding: 12px;
+  border-radius: var(--radius);
+  text-align: center;
+  border: 2px solid transparent;
+  transition: var(--transition);
+  cursor: pointer;
+}
+
+.dashboard-room-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+}
+
+.dashboard-room-card.available {
+  background: rgba(40, 167, 69, 0.08);
+  border-color: rgba(40, 167, 69, 0.2);
+}
+
+.dashboard-room-card.occupied {
+  background: rgba(220, 53, 69, 0.08);
+  border-color: rgba(220, 53, 69, 0.2);
+}
+
+.dashboard-room-card.maintenance {
+  background: rgba(255, 193, 7, 0.08);
+  border-color: rgba(255, 193, 7, 0.2);
+}
+
+.dashboard-room-number {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--dark);
+  margin-bottom: 4px;
+}
+
+.dashboard-room-type {
+  font-size: 0.7rem;
+  color: var(--text-lighter);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.dashboard-room-status-label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  margin-top: 4px;
+}
+
+.dashboard-room-card.available .dashboard-room-status-label {
+  color: var(--success);
+}
+
+.dashboard-room-card.occupied .dashboard-room-status-label {
+  color: var(--danger);
+}
+
+.dashboard-room-card.maintenance .dashboard-room-status-label {
+  color: #856404;
+}
+
+/* Dashboard Bottom Grid */
+.dashboard-bottom-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+/* Recent Reviews */
+.dashboard-reviews {
+  background: var(--bg);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  padding: 24px;
+}
+
+.dashboard-reviews-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--dark);
+  margin-bottom: 20px;
+}
+
+.dashboard-review-item {
+  display: flex;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.dashboard-review-item:last-child {
+  border-bottom: none;
+}
+
+.dashboard-review-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.8rem;
+  flex-shrink: 0;
+}
+
+.dashboard-review-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.dashboard-review-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 4px;
+}
+
+.dashboard-review-name {
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: var(--dark);
+}
+
+.dashboard-review-date {
+  font-size: 0.75rem;
+  color: var(--text-lighter);
+}
+
+.dashboard-review-stars {
+  display: flex;
+  gap: 2px;
+  color: var(--warning);
+  font-size: 0.75rem;
+  margin-bottom: 4px;
+}
+
+.dashboard-review-text {
+  font-size: 0.8rem;
+  color: var(--text-light);
+  line-height: 1.5;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Upcoming Check-ins */
+.dashboard-checkins {
+  background: var(--bg);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  padding: 24px;
+}
+
+.dashboard-checkins-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--dark);
+  margin-bottom: 20px;
+}
+
+.dashboard-checkin-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.dashboard-checkin-item:last-child {
+  border-bottom: none;
+}
+
+.dashboard-checkin-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.dashboard-checkin-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--bg-alt);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  flex-shrink: 0;
+}
+
+.dashboard-checkin-name {
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: var(--dark);
+}
+
+.dashboard-checkin-room {
+  font-size: 0.8rem;
+  color: var(--text-light);
+}
+
+.dashboard-checkin-time {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--text-lighter);
+  text-align: right;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .dashboard-charts {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-bottom-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .dashboard-quick-actions {
+    flex-direction: column;
+  }
+
+  .dashboard-quick-action {
+    justify-content: center;
+  }
+
+  .dashboard-pie-chart {
+    flex-direction: column;
+  }
+
+  .dashboard-room-status-grid {
+    grid-template-columns: repeat(auto-fill, minmax(80px, 1fr));
+  }
+}

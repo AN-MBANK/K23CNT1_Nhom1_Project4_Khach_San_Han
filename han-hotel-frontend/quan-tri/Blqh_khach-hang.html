@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quản lý khách hàng - HAN Hotel Admin</title>
+  <link rel="stylesheet" href="../css/reset.css">
+  <link rel="stylesheet" href="../css/Blqh_sidebar.css">
+  <link rel="stylesheet" href="../css/Blqh_quan-tri.css">
+</head>
+<body>
+  <button class="sidebar-toggle" aria-label="Menu">☰</button>
+  <div class="sidebar-overlay"></div>
+
+  <aside class="sidebar">
+    <div class="sidebar-logo">
+      <a href="Blqh_index.html">HAN Hotel <span>Admin Panel</span></a>
+    </div>
+    <nav class="sidebar-menu">
+      <a href="Blqh_index.html" class="menu-item">📊 Dashboard</a>
+      <a href="Blqh_phong.html" class="menu-item">🏨 Phòng</a>
+      <a href="Blqh_loai-phong.html" class="menu-item">🏷️ Loại phòng</a>
+      <a href="Blqh_dat-phong.html" class="menu-item">📋 Đặt phòng</a>
+      <a href="Blqh_khach-hang.html" class="menu-item active">👥 Khách hàng</a>
+      <a href="Blqh_nhan-vien.html" class="menu-item">👨‍💼 Nhân viên</a>
+      <a href="Blqh_dich-vu.html" class="menu-item">🛎️ Dịch vụ</a>
+      <a href="Blqh_khuyen-mai.html" class="menu-item">🎁 Khuyến mãi</a>
+      <a href="Blqh_hoa-don.html" class="menu-item">🧾 Hóa đơn</a>
+      <a href="Blqh_danh-gia.html" class="menu-item">⭐ Đánh giá</a>
+    </nav>
+    <div class="sidebar-user">
+      <span>👤 Admin</span>
+      <a href="Blqh_dang-nhap.html">Đăng xuất</a>
+    </div>
+  </aside>
+
+  <main class="admin-content">
+    <div class="top-bar">
+      <h1>👥 Quản lý khách hàng</h1>
+      <div class="top-bar-actions">
+        <input type="text" placeholder="Tìm kiếm khách hàng..." id="customer-search">
+        <button class="notification-btn" aria-label="Thông báo">🔔</button>
+        <div class="user-avatar">A</div>
+      </div>
+    </div>
+
+    <div class="page-content">
+      <!-- Page Header -->
+      <div class="page-header">
+        <h2 id="customer-count" style="font-size: 14px; color: #64748b;">Tổng số: <strong>0</strong> khách hàng</h2>
+        <button class="btn btn-primary" id="open-add-customer">+ Thêm khách hàng</button>
+      </div>
+
+      <!-- Customers Table -->
+      <div class="table-container">
+        <table class="data-table" id="customer-table">
+          <thead>
+            <tr>
+              <th>STT</th>
+              <th>Mã KH</th>
+              <th>Họ tên</th>
+              <th>SĐT</th>
+              <th>Email</th>
+              <th>CMND/CCCD</th>
+              <th>Quốc tịch</th>
+              <th>Hành động</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td colspan="8">Đang tải...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <!-- Add/Edit Customer Modal -->
+  <div class="modal-overlay" id="customer-modal">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 id="modal-title-customer">Thêm khách hàng mới</h2>
+        <button class="modal-close">✕</button>
+      </div>
+      <div class="modal-body">
+        <form id="customer-form">
+          <div class="two-col">
+            <div class="form-group">
+              <label for="kh-hoten">Họ tên <span style="color:red">*</span></label>
+              <input type="text" id="kh-hoten" placeholder="Họ và tên đầy đủ" required>
+            </div>
+            <div class="form-group">
+              <label for="kh-cmnd">CMND/CCCD</label>
+              <input type="text" id="kh-cmnd" placeholder="Số CMND hoặc CCCD">
+            </div>
+          </div>
+          <div class="two-col">
+            <div class="form-group">
+              <label for="kh-sdt">Số điện thoại</label>
+              <input type="text" id="kh-sdt" placeholder="Số điện thoại">
+            </div>
+            <div class="form-group">
+              <label for="kh-email">Email</label>
+              <input type="email" id="kh-email" placeholder="email@example.com">
+            </div>
+          </div>
+          <div class="two-col">
+            <div class="form-group">
+              <label for="kh-quoctich">Quốc tịch</label>
+              <input type="text" id="kh-quoctich" placeholder="Quốc tịch" value="Việt Nam">
+            </div>
+            <div class="form-group">
+              <label for="kh-diachi">Địa chỉ</label>
+              <input type="text" id="kh-diachi" placeholder="Địa chỉ">
+            </div>
+          </div>
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary modal-close">Hủy</button>
+        <button class="btn btn-primary" id="btn-save-customer">Lưu</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="../js/api.js" defer></script>
+    <script src="../js/quan-tri/Blqh_sidebar.js" defer></script>
+    <script src="../js/quan-tri/Blqh_khach-hang.js" defer></script>
+</body>
+</html>

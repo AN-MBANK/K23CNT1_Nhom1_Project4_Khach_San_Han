@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dịch vụ tại HAN Hotel - Nhà hàng, Spa, Hồ bơi, Gym và nhiều tiện ích 5 sao khác.">
+    <title>Dịch Vụ - HAN Hotel</title>
+    <link rel="stylesheet" href="../css/reset.css">
+    <link rel="stylesheet" href="../css/Ntd_header.css">
+    <link rel="stylesheet" href="../css/Ntd_footer.css">
+    <link rel="stylesheet" href="../css/Ntd_dich-vu.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- ========== HEADER ========== -->
+    <header class="header" id="header">
+        <div class="header-container container">
+            <a href="Ntd_index.html" class="header-logo">
+                <span class="header-logo-icon">★</span>
+                <span class="header-logo-text">HAN <span class="header-logo-accent">Hotel</span></span>
+            </a>
+            <nav class="header-nav" id="mainNav">
+                <a href="Ntd_index.html" class="header-nav-item">Trang chủ</a>
+                <a href="Ntd_phong.html" class="header-nav-item">Phòng</a>
+                <a href="Ntd_dich-vu.html" class="header-nav-item header-nav-item--active">Dịch vụ</a>
+                <a href="Ntd_lien-he.html" class="header-nav-item">Liên hệ</a>
+            </nav>
+            <div class="header-actions">
+                <a href="Ntd_dang-nhap.html" class="btn btn-outline">Đăng nhập</a>
+                <a href="Ntd_dang-ky.html" class="btn btn-primary">Đăng ký</a>
+            </div>
+            <button class="header-mobile-toggle" id="mobileToggle" aria-label="Mở menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        <div class="mobile-menu-overlay" id="mobileOverlay"></div>
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="Ntd_index.html" class="mobile-menu-link">Trang chủ</a>
+            <a href="Ntd_phong.html" class="mobile-menu-link">Phòng</a>
+            <a href="Ntd_dich-vu.html" class="mobile-menu-link mobile-menu-link--active">Dịch vụ</a>
+            <a href="Ntd_lien-he.html" class="mobile-menu-link">Liên hệ</a>
+            <div class="mobile-menu-actions">
+                <a href="Ntd_dang-nhap.html" class="btn btn-outline btn-block">Đăng nhập</a>
+                <a href="Ntd_dang-ky.html" class="btn btn-primary btn-block">Đăng ký</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="services-page section-padding">
+        <div class="container">
+            <!-- Page Header -->
+            <div class="services-header">
+                <h1 class="services-page-title">Dịch Vụ Của Chúng Tôi</h1>
+                <p class="services-page-desc">Tận hưởng những dịch vụ tiện ích đẳng cấp 5 sao tại HAN Hotel</p>
+            </div>
+
+            <!-- Category Filter Tabs -->
+            <div class="services-tabs">
+                <button class="services-tab services-tab--active" data-category="all">Tất cả</button>
+                <button class="services-tab" data-category="am-thuc">🍽️ Ẩm thực</button>
+                <button class="services-tab" data-category="spa">💆 Spa & Làm đẹp</button>
+                <button class="services-tab" data-category="the-thao">🏋️ Thể thao</button>
+                <button class="services-tab" data-category="khac">📋 Khác</button>
+            </div>
+
+            <!-- Services Grid -->
+            <div class="services-grid" id="servicesGrid">
+                <!-- Nhà hàng -->
+                <article class="services-card" data-category="am-thuc">
+                    <div class="services-card-image">
+                        <img src="../images/service-restaurant.png" alt="Nhà hàng" loading="lazy">
+                        <span class="services-card-category-badge">🍽️ Ẩm thực</span>
+                    </div>
+                    <div class="services-card-content">
+                        <h3 class="services-card-title">Nhà hàng HAN</h3>
+                        <p class="services-card-desc">Trải nghiệm ẩm thực Á-Âu đẳng cấp với các món ăn sáng tạo từ đầu bếp nổi tiếng. Không gian sang trọng phục vụ cả bữa sáng buffet và bữa tối à la carte.</p>
+                        <div class="services-card-prices">
+                            <span class="services-card-price">Buffet sáng: 250.000đ/người</span>
+                            <span class="services-card-price">À la carte: từ 150.000đ</span>
+                        </div>
+                        <button class="btn btn-primary btn-sm">Sử dụng dịch vụ</button>
+                    </div>
+                </article>
+
+                <!-- Spa -->
+                <article class="services-card" data-category="spa">
+                    <div class="services-card-image">
+                        <img src="../images/service-spa.png" alt="Spa & Massage" loading="lazy">
+                        <span class="services-card-category-badge">💆 Spa & Làm đẹp</span>
+                    </div>
+                    <div class="services-card-content">
+                        <h3 class="services-card-title">Spa & Massage</h3>
+                        <p class="services-card-desc">Thư giãn tuyệt đối với liệu trình massage truyền thống Việt kết hợp kỹ thuật hiện đại. Không gian yên tĩnh với hương tinh dầu thiên nhiên.</p>
+                        <div class="services-card-prices">
+                            <span class="services-card-price">Massage: 500.000đ/lần</span>
+                            <span class="services-card-price">Chăm sóc da: 800.000đ/lần</span>
+                        </div>
+                        <button class="btn btn-primary btn-sm">Sử dụng dịch vụ</button>
+                    </div>
+                </article>
+
+                <!-- Hồ bơi -->
+                <article class="services-card" data-category="the-thao">
+                    <div class="services-card-image">
+                        <img src="../images/service-pool.png" alt="Hồ bơi" loading="lazy">
+                        <span class="services-card-category-badge">🏋️ Thể thao</span>
+                    </div>
+                    <div class="services-card-content">
+                        <h3 class="services-card-title">Hồ bơi ngoài trời</h3>
+                        <p class="services-card-desc">Hồ bơi vô cực panorama với tầm nhìn tuyệt đẹp ra thành phố. Phục vụ đồ uống tại pool bar, khu vực ghế nằm thư giãn.</p>
+                        <div class="services-card-prices">
+                            <span class="services-card-price">Vé vào cổng: 100.000đ/lượt</span>
+                        </div>
+                        <button class="btn btn-primary btn-sm">Sử dụng dịch vụ</button>
+                    </div>
+                </article>
+
+                <!-- Gym -->
+                <article class="services-card" data-category="the-thao">
+                    <div class="services-card-image">
+                        <img src="../images/service-gym.png" alt="Gym & Fitness" loading="lazy">
+                        <span class="services-card-category-badge">🏋️ Thể thao</span>
+                    </div>
+                    <div class="services-card-content">
+                        <h3 class="services-card-title">Gym & Fitness Center</h3>
+                        <p class="services-card-desc">Phòng tập hiện đại với trang thiết bị Technogym cao cấp, huấn luyện viên cá nhân sẵn sàng hỗ trợ, mở cửa 24/7.</p>
+                        <div class="services-card-prices">
+                            <span class="services-card-price">Tập luyện: 80.000đ/lượt</span>
+                        </div>
+                        <button class="btn btn-primary btn-sm">Sử dụng dịch vụ</button>
+                    </div>
+                </article>
+
+                <!-- Phòng họp -->
+                <article class="services-card" data-category="khac">
+                    <div class="services-card-image services-card-image--placeholder">
+                        <span class="services-card-placeholder-icon">🏢</span>
+                    </div>
+                    <div class="services-card-content">
+                        <h3 class="services-card-title">Phòng họp & Sự kiện</h3>
+                        <p class="services-card-desc">Không gian họp chuyên nghiệp với sức chứa lên đến 200 người, trang bị màn hình LED, âm thanh hiện đại và dịch vụ tiệc trà.</p>
+                        <div class="services-card-prices">
+                            <span class="services-card-price">Thuê phòng họp: 2.000.000đ/giờ</span>
+                        </div>
+                        <button class="btn btn-primary btn-sm">Sử dụng dịch vụ</button>
+                    </div>
+                </article>
+
+                <!-- Xe đưa đón -->
+                <article class="services-card" data-category="khac">
+                    <div class="services-card-image services-card-image--placeholder">
+                        <span class="services-card-placeholder-icon">🚗</span>
+                    </div>
+                    <div class="services-card-content">
+                        <h3 class="services-card-title">Xe đưa đón sân bay</h3>
+                        <p class="services-card-desc">Dịch vụ đưa đón VIP từ sân bay Tân Sơn Nhất với xe sang, tài xế chuyên nghiệp và tặng kèm nước uống.</p>
+                        <div class="services-card-prices">
+                            <span class="services-card-price">Đưa đón sân bay: 300.000đ/chuyến</span>
+                        </div>
+                        <button class="btn btn-primary btn-sm">Sử dụng dịch vụ</button>
+                    </div>
+                </article>
+
+                <!-- Giặt ủi -->
+                <article class="services-card" data-category="khac">
+                    <div class="services-card-image services-card-image--placeholder">
+                        <span class="services-card-placeholder-icon">👔</span>
+                    </div>
+                    <div class="services-card-content">
+                        <h3 class="services-card-title">Giặt ủi</h3>
+                        <p class="services-card-desc">Dịch vụ giặt ủi nhanh chóng và chuyên nghiệp, giao trong vòng 4 giờ. Hỗ trợ giặt khô cho đồ cao cấp.</p>
+                        <div class="services-card-prices">
+                            <span class="services-card-price">Giặt ủi: 50.000đ/vật</span>
+                        </div>
+                        <button class="btn btn-primary btn-sm">Sử dụng dịch vụ</button>
+                    </div>
+                </article>
+
+                <!-- Thuê xe -->
+                <article class="services-card" data-category="khac">
+                    <div class="services-card-image services-card-image--placeholder">
+                        <span class="services-card-placeholder-icon">🚙</span>
+                    </div>
+                    <div class="services-card-content">
+                        <h3 class="services-card-title">Thuê xe tự lái</h3>
+                        <p class="services-card-desc">Thuê xe du lịch với nhiều loại xe từ 4 đến 16 chỗ, có GPS tích hợp và bảo hiểm du lịch đầy đủ.</p>
+                        <div class="services-card-prices">
+                            <span class="services-card-price">Thuê xe: 1.500.000đ/ngày</span>
+                        </div>
+                        <button class="btn btn-primary btn-sm">Sử dụng dịch vụ</button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span class="footer-logo-icon">★</span>
+                        <span class="footer-logo-text">HAN <span>Hotel</span></span>
+                    </div>
+                    <p class="footer-desc">Khách sạn 5 sao hàng đầu tại trung tâm TP.HCM với dịch vụ đẳng cấp quốc tế và không gian sang trọng.</p>
+                    <div class="footer-social">
+                        <a href="#" class="footer-social-link" aria-label="Facebook">f</a>
+                        <a href="#" class="footer-social-link" aria-label="Instagram">in</a>
+                        <a href="#" class="footer-social-link" aria-label="YouTube">yt</a>
+                        <a href="#" class="footer-social-link" aria-label="Twitter">tw</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Khám phá</h4>
+                    <ul class="footer-links">
+                        <li><a href="Ntd_index.html" class="footer-link">Trang chủ</a></li>
+                        <li><a href="Ntd_phong.html" class="footer-link">Phòng nghỉ</a></li>
+                        <li><a href="Ntd_dich-vu.html" class="footer-link">Dịch vụ</a></li>
+                        <li><a href="Ntd_lien-he.html" class="footer-link">Liên hệ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Dịch vụ</h4>
+                    <ul class="footer-links">
+                        <li><a href="Ntd_dich-vu.html" class="footer-link">Nhà hàng</a></li>
+                        <li><a href="Ntd_dich-vu.html" class="footer-link">Spa & Massage</a></li>
+                        <li><a href="Ntd_dich-vu.html" class="footer-link">Hồ bơi</a></li>
+                        <li><a href="Ntd_dich-vu.html" class="footer-link">Gym & Fitness</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Liên hệ</h4>
+                    <div class="footer-contact">
+                        <p class="footer-contact-item">
+                            <span class="footer-contact-icon">📍</span>
+                            123 Nguyễn Huệ, Q.1, TP.HCM
+                        </p>
+                        <p class="footer-contact-item">
+                            <span class="footer-contact-icon">📞</span>
+                            028 1234 5678
+                        </p>
+                        <p class="footer-contact-item">
+                            <span class="footer-contact-icon">✉️</span>
+                            info@hanhotel.vn
+                        </p>
+                        <p class="footer-contact-item">
+                            <span class="footer-contact-icon">🕐</span>
+                            24/7 – Luôn sẵn sàng phục vụ
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 HAN Hotel. Tất cả quyền được bảo lưu.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/khach-hang/Ntd_header.js" defer></script>
+    <script src="../js/khach-hang/Ntd_footer.js" defer></script>
+    <script src="../js/khach-hang/Ntd_dich-vu.js" defer></script>
+</body>
+</html>

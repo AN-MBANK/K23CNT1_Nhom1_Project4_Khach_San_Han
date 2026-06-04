@@ -1,0 +1,433 @@
+/* ============================================
+   HAN Hotel - Customer Account / Profile (Tài khoản)
+   ============================================ */
+
+.profile-page {
+  padding-top: 90px;
+  min-height: 100vh;
+  background: var(--bg-alt);
+}
+
+.profile-grid {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 20px 60px;
+  align-items: start;
+}
+
+/* Profile Sidebar */
+.profile-sidebar {
+  background: var(--bg);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  position: sticky;
+  top: 100px;
+}
+
+.profile-avatar-section {
+  padding: 30px 24px;
+  text-align: center;
+  background: linear-gradient(135deg, var(--dark) 0%, var(--dark-lighter) 100%);
+}
+
+.profile-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin: 0 auto 12px;
+  border: 3px solid rgba(255, 255, 255, 0.3);
+}
+
+.profile-avatar-text {
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.profile-name {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 4px;
+}
+
+.profile-email {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.profile-member-badge {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 4px 12px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  letter-spacing: 0.3px;
+}
+
+/* Sidebar Navigation */
+.profile-nav {
+  padding: 16px 0;
+}
+
+.profile-nav-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 24px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--text);
+  text-decoration: none;
+  transition: var(--transition);
+  cursor: pointer;
+  border: none;
+  background: none;
+  width: 100%;
+  text-align: left;
+}
+
+.profile-nav-item:hover {
+  color: var(--primary-dark);
+  background: var(--bg-alt);
+}
+
+.profile-nav-item--active {
+  color: var(--primary-dark);
+  background: rgba(200, 169, 81, 0.08);
+  border-left: 3px solid var(--primary);
+}
+
+.profile-nav-icon {
+  font-size: 1.1rem;
+  width: 24px;
+  text-align: center;
+}
+
+.profile-nav-item--logout {
+  color: var(--danger);
+  margin-top: 8px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border-light);
+}
+
+.profile-nav-item--logout:hover {
+  background: rgba(220, 53, 69, 0.05);
+  color: var(--danger);
+}
+
+/* Profile Main Content */
+.profile-content {
+  min-height: 500px;
+}
+
+/* Profile Tabs (hidden/shown via JS) */
+.profile-tab {
+  display: block;
+}
+
+/* Profile Info Section */
+.profile-section {
+  background: var(--bg);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  padding: 30px;
+  margin-bottom: 24px;
+}
+
+.profile-section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 2px solid var(--border-light);
+}
+
+.profile-section-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--dark);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.profile-section-count {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text-lighter);
+}
+
+/* Profile Form */
+.profile-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.profile-form-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  margin-top: 20px;
+}
+
+/* Profile Stats */
+.profile-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.profile-stat-card {
+  background: var(--bg);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  padding: 20px;
+  text-align: center;
+  transition: var(--transition);
+}
+
+.profile-stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+
+.profile-stat-number {
+  display: block;
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: var(--dark);
+  line-height: 1;
+  margin-bottom: 4px;
+}
+
+.profile-stat-label {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--text-lighter);
+}
+
+/* Booking History */
+.profile-bookings {
+  overflow: hidden;
+}
+
+.profile-bookings-table-wrapper {
+  overflow-x: auto;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.profile-bookings-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.profile-bookings-table th {
+  padding: 12px 16px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-lighter);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  text-align: left;
+  background: var(--bg-alt);
+  white-space: nowrap;
+}
+
+.profile-bookings-table td {
+  padding: 14px 16px;
+  font-size: 0.9rem;
+  color: var(--text);
+  border-bottom: 1px solid var(--border-light);
+  white-space: nowrap;
+}
+
+.profile-bookings-table tr:hover td {
+  background: var(--bg-alt);
+}
+
+/* Booking Code & Total */
+.booking-code {
+  font-weight: 600;
+  color: var(--dark);
+}
+
+.booking-total {
+  font-weight: 600;
+  color: var(--dark);
+}
+
+.booking-total--cancelled {
+  color: var(--text-lighter);
+  text-decoration: line-through;
+}
+
+/* Status Badges */
+.status-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+.status-badge--completed {
+  background: rgba(40, 167, 69, 0.1);
+  color: #28a745;
+}
+
+.status-badge--confirmed {
+  background: rgba(200, 169, 81, 0.1);
+  color: var(--primary-dark);
+}
+
+.status-badge--cancelled {
+  background: rgba(220, 53, 69, 0.1);
+  color: var(--danger);
+}
+
+/* Reviews List */
+.profile-reviews-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.profile-review-item {
+  padding: 16px;
+  background: var(--bg-alt);
+  border-radius: var(--radius);
+}
+
+.profile-review-item:last-child {
+  margin-bottom: 0;
+}
+
+.profile-review-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.profile-review-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.profile-review-room {
+  font-weight: 600;
+  color: var(--dark);
+  font-size: 0.95rem;
+}
+
+.profile-review-date {
+  font-size: 0.8rem;
+  color: var(--text-lighter);
+}
+
+.profile-review-stars {
+  display: flex;
+  gap: 3px;
+  color: var(--warning);
+  font-size: 0.85rem;
+  margin-bottom: 8px;
+}
+
+.profile-review-text {
+  font-size: 0.9rem;
+  color: var(--text-light);
+  line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .profile-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-sidebar {
+    position: static;
+  }
+
+  .profile-avatar-section {
+    display: none;
+  }
+
+  .profile-nav {
+    display: flex;
+    overflow-x: auto;
+    padding: 8px;
+    gap: 4px;
+  }
+
+  .profile-nav-item {
+    white-space: nowrap;
+    padding: 10px 16px;
+    font-size: 0.85rem;
+    border-left: none !important;
+    border-radius: var(--radius);
+  }
+
+  .profile-nav-item--active {
+    background: rgba(200, 169, 81, 0.1);
+    border-radius: var(--radius);
+  }
+
+  .profile-nav-item--logout {
+    margin-top: 0;
+    padding-top: 10px;
+    border-top: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .profile-form {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-form-actions {
+    flex-direction: column;
+  }
+
+  .profile-form-actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .profile-section-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .profile-review-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+}

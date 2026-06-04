@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Đặt phòng trực tuyến tại HAN Hotel - Nhanh chóng, tiện lợi với nhiều ưu đãi.">
+    <title>Đặt Phòng - HAN Hotel</title>
+    <link rel="stylesheet" href="../css/reset.css">
+    <link rel="stylesheet" href="../css/Ntd_header.css">
+    <link rel="stylesheet" href="../css/Ntd_footer.css">
+    <link rel="stylesheet" href="../css/Ntd_dat-phong.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- ========== HEADER ========== -->
+    <header class="header" id="header">
+        <div class="header-container container">
+            <a href="Ntd_index.html" class="header-logo">
+                <span class="header-logo-icon">★</span>
+                <span class="header-logo-text">HAN <span class="header-logo-accent">Hotel</span></span>
+            </a>
+            <nav class="header-nav" id="mainNav">
+                <a href="Ntd_index.html" class="header-nav-item">Trang chủ</a>
+                <a href="Ntd_phong.html" class="header-nav-item">Phòng</a>
+                <a href="Ntd_dich-vu.html" class="header-nav-item">Dịch vụ</a>
+                <a href="Ntd_lien-he.html" class="header-nav-item">Liên hệ</a>
+            </nav>
+            <div class="header-actions">
+                <a href="Ntd_dang-nhap.html" class="btn btn-outline">Đăng nhập</a>
+                <a href="Ntd_dang-ky.html" class="btn btn-primary">Đăng ký</a>
+            </div>
+            <button class="header-mobile-toggle" id="mobileToggle" aria-label="Mở menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        <div class="mobile-menu-overlay" id="mobileOverlay"></div>
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="Ntd_index.html" class="mobile-menu-link">Trang chủ</a>
+            <a href="Ntd_phong.html" class="mobile-menu-link">Phòng</a>
+            <a href="Ntd_dich-vu.html" class="mobile-menu-link">Dịch vụ</a>
+            <a href="Ntd_lien-he.html" class="mobile-menu-link">Liên hệ</a>
+            <div class="mobile-menu-actions">
+                <a href="Ntd_dang-nhap.html" class="btn btn-outline btn-block">Đăng nhập</a>
+                <a href="Ntd_dang-ky.html" class="btn btn-primary btn-block">Đăng ký</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="booking-page section-padding">
+        <div class="container">
+            <!-- Page Title -->
+            <div class="booking-page-header">
+                <h1 class="booking-page-title">Đặt Phòng</h1>
+                <p class="booking-page-desc">Hoàn tất thông tin để đặt phòng tại HAN Hotel</p>
+            </div>
+
+            <!-- Step Indicator -->
+            <div class="booking-steps">
+                <div class="booking-step booking-step--active">
+                    <span class="booking-step-number">1</span>
+                    <span class="booking-step-label">Thông tin cá nhân</span>
+                </div>
+                <div class="booking-step-line"></div>
+                <div class="booking-step">
+                    <span class="booking-step-number">2</span>
+                    <span class="booking-step-label">Chi tiết đặt phòng</span>
+                </div>
+                <div class="booking-step-line"></div>
+                <div class="booking-step">
+                    <span class="booking-step-number">3</span>
+                    <span class="booking-step-label">Xác nhận</span>
+                </div>
+            </div>
+
+            <div class="booking-grid">
+                <!-- Left: Booking Form -->
+                <div class="booking-form-wrapper">
+                    <form id="bookingForm" class="booking-form">
+                        <!-- Step 1: Personal Info -->
+                        <fieldset class="booking-form-section" id="step1">
+                            <legend class="booking-form-section-title">
+                                <span class="section-number">1</span>
+                                Thông tin cá nhân
+                            </legend>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="hoTen" class="form-label">Họ tên <span class="required">*</span></label>
+                                    <input type="text" id="hoTen" class="form-input" placeholder="Nhập họ và tên đầy đủ" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email" class="form-label">Email <span class="required">*</span></label>
+                                    <input type="email" id="email" class="form-input" placeholder="example@email.com" required>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="soDienThoai" class="form-label">Số điện thoại <span class="required">*</span></label>
+                                    <input type="tel" id="soDienThoai" class="form-input" placeholder="0901 234 567" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="cmnd" class="form-label">CMND/CCCD <span class="required">*</span></label>
+                                    <input type="text" id="cmnd" class="form-input" placeholder="Nhập số CMND hoặc CCCD" required>
+                                </div>
+                            </div>
+                        </fieldset>
+
+                        <!-- Step 2: Booking Details -->
+                        <fieldset class="booking-form-section" id="step2">
+                            <legend class="booking-form-section-title">
+                                <span class="section-number">2</span>
+                                Chi tiết đặt phòng
+                            </legend>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="phongSelect" class="form-label">Phòng <span class="required">*</span></label>
+                                    <select id="phongSelect" class="form-select" required>
+                                        <option value="">-- Chọn phòng --</option>
+                                        <optgroup label="Standard - 800.000đ/đêm">
+                                            <option value="101">Phòng 101 - Tầng 1</option>
+                                            <option value="103">Phòng 103 - Tầng 1</option>
+                                            <option value="104">Phòng 104 - Tầng 1</option>
+                                        </optgroup>
+                                        <optgroup label="Superior - 1.200.000đ/đêm">
+                                            <option value="105">Phòng 105 - Tầng 2</option>
+                                            <option value="106">Phòng 106 - Tầng 2</option>
+                                            <option value="108">Phòng 108 - Tầng 3</option>
+                                        </optgroup>
+                                        <optgroup label="Deluxe - 1.800.000đ/đêm">
+                                            <option value="110">Phòng 110 - Tầng 3</option>
+                                            <option value="111">Phòng 111 - Tầng 4</option>
+                                        </optgroup>
+                                        <optgroup label="Suite - 3.500.000đ/đêm">
+                                            <option value="115">Phòng 115 - Tầng 4</option>
+                                            <option value="120">Phòng 120 - Tầng 5</option>
+                                        </optgroup>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="soKhach" class="form-label">Số khách <span class="required">*</span></label>
+                                    <select id="soKhach" class="form-select" required>
+                                        <option value="1">1 người</option>
+                                        <option value="2" selected>2 người</option>
+                                        <option value="3">3 người</option>
+                                        <option value="4">4 người</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="checkinDate" class="form-label">Ngày nhận phòng <span class="required">*</span></label>
+                                    <input type="date" id="checkinDate" class="form-input" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="checkoutDate" class="form-label">Ngày trả phòng <span class="required">*</span></label>
+                                    <input type="date" id="checkoutDate" class="form-input" required>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="maKhuyenMai" class="form-label">Mã khuyến mãi</label>
+                                    <input type="text" id="maKhuyenMai" class="form-input" placeholder="Nhập mã khuyến mãi (nếu có)">
+                                    <small class="form-hint">Mã hiện tại: SUMMER2026 (15%), WELCOME10 (10%), VIP20 (20%)</small>
+                                </div>
+                                <div class="form-group">
+                                    <label for="yeuCauDacBiet" class="form-label">Yêu cầu đặc biệt</label>
+                                    <textarea id="yeuCauDacBiet" class="form-textarea" rows="4" placeholder="Nhận giường đôi, phòng không hút thuốc, thêm ghế trẻ em..."></textarea>
+                                </div>
+                            </div>
+                        </fieldset>
+
+                        <!-- Step 3: Confirm -->
+                        <fieldset class="booking-form-section" id="step3">
+                            <legend class="booking-form-section-title">
+                                <span class="section-number">3</span>
+                                Xác nhận đặt phòng
+                            </legend>
+                            <div class="booking-confirm-info">
+                                <div class="confirm-row">
+                                    <span class="confirm-label">Họ tên:</span>
+                                    <span class="confirm-value" id="confirmName">—</span>
+                                </div>
+                                <div class="confirm-row">
+                                    <span class="confirm-label">Email:</span>
+                                    <span class="confirm-value" id="confirmEmail">—</span>
+                                </div>
+                                <div class="confirm-row">
+                                    <span class="confirm-label">Số điện thoại:</span>
+                                    <span class="confirm-value" id="confirmPhone">—</span>
+                                </div>
+                                <div class="confirm-row">
+                                    <span class="confirm-label">Phòng:</span>
+                                    <span class="confirm-value" id="confirmRoom">—</span>
+                                </div>
+                                <div class="confirm-row">
+                                    <span class="confirm-label">Ngày nhận:</span>
+                                    <span class="confirm-value" id="confirmCheckin">—</span>
+                                </div>
+                                <div class="confirm-row">
+                                    <span class="confirm-label">Ngày trả:</span>
+                                    <span class="confirm-value" id="confirmCheckout">—</span>
+                                </div>
+                                <div class="confirm-row">
+                                    <span class="confirm-label">Số khách:</span>
+                                    <span class="confirm-value" id="confirmGuests">—</span>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-checkbox-label">
+                                    <input type="checkbox" id="agreeTerms" required>
+                                    <span>Tôi đồng ý với <a href="#" class="form-link">điều khoản và điều kiện</a> của HAN Hotel</span>
+                                </label>
+                            </div>
+                        </fieldset>
+
+                        <!-- Navigation Buttons -->
+                        <div class="booking-form-actions">
+                            <button type="button" class="btn btn-outline" id="prevStep" style="display:none;">‹ Quay lại</button>
+                            <button type="button" class="btn btn-primary" id="nextStep">Tiếp theo ›</button>
+                            <button type="submit" class="btn btn-primary btn-lg" id="submitBooking" style="display:none;">✓ Xác nhận đặt phòng</button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Right: Booking Summary Sidebar -->
+                <aside class="booking-summary">
+                    <div class="booking-summary-card">
+                        <h3 class="booking-summary-title">Tóm tắt đặt phòng</h3>
+                        
+                        <div class="booking-summary-room" id="summaryRoom">
+                            <div class="summary-room-placeholder">
+                                <span class="summary-room-icon">🏨</span>
+                                <p>Chọn phòng để xem thông tin</p>
+                            </div>
+                        </div>
+
+                        <div class="booking-summary-dates">
+                            <div class="summary-date-item">
+                                <span class="summary-date-label">Ngày nhận</span>
+                                <span class="summary-date-value" id="summaryCheckin">—</span>
+                            </div>
+                            <div class="summary-date-arrow">→</div>
+                            <div class="summary-date-item">
+                                <span class="summary-date-label">Ngày trả</span>
+                                <span class="summary-date-value" id="summaryCheckout">—</span>
+                            </div>
+                        </div>
+
+                        <div class="booking-summary-nights">
+                            <span>Số đêm:</span>
+                            <span id="summaryNights">0</span>
+                        </div>
+
+                        <div class="booking-summary-pricing">
+                            <div class="pricing-row">
+                                <span>Đơn giá/đêm</span>
+                                <span id="summaryPricePerNight">0đ</span>
+                            </div>
+                            <div class="pricing-row">
+                                <span id="summaryNightsLabel">0 đêm</span>
+                                <span id="summarySubtotal">0đ</span>
+                            </div>
+                            <div class="pricing-row pricing-row--discount" id="summaryDiscountRow" style="display:none;">
+                                <span>Khuyến mãi</span>
+                                <span id="summaryDiscount">-0đ</span>
+                            </div>
+                            <div class="pricing-divider"></div>
+                            <div class="pricing-row pricing-row--total">
+                                <span>Tổng cộng</span>
+                                <span id="summaryTotal">0đ</span>
+                            </div>
+                        </div>
+
+                        <div class="booking-summary-note">
+                            <p>💡 Giá đã bao gồm thuế và phí dịch vụ</p>
+                            <p>🕒 Giờ nhận phòng: 14:00 | Giờ trả phòng: 12:00</p>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span class="footer-logo-icon">★</span>
+                        <span class="footer-logo-text">HAN <span>Hotel</span></span>
+                    </div>
+                    <p class="footer-desc">Khách sạn 5 sao hàng đầu tại trung tâm TP.HCM với dịch vụ đẳng cấp quốc tế và không gian sang trọng.</p>
+                    <div class="footer-social">
+                        <a href="#" class="footer-social-link" aria-label="Facebook">f</a>
+                        <a href="#" class="footer-social-link" aria-label="Instagram">in</a>
+                        <a href="#" class="footer-social-link" aria-label="YouTube">yt</a>
+                        <a href="#" class="footer-social-link" aria-label="Twitter">tw</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Khám phá</h4>
+                    <ul class="footer-links">
+                        <li><a href="Ntd_index.html" class="footer-link">Trang chủ</a></li>
+                        <li><a href="Ntd_phong.html" class="footer-link">Phòng nghỉ</a></li>
+                        <li><a href="Ntd_dich-vu.html" class="footer-link">Dịch vụ</a></li>
+                        <li><a href="Ntd_lien-he.html" class="footer-link">Liên hệ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Dịch vụ</h4>
+                    <ul class="footer-links">
+                        <li><a href="Ntd_dich-vu.html" class="footer-link">Nhà hàng</a></li>
+                        <li><a href="Ntd_dich-vu.html" class="footer-link">Spa & Massage</a></li>
+                        <li><a href="Ntd_dich-vu.html" class="footer-link">Hồ bơi</a></li>
+                        <li><a href="Ntd_dich-vu.html" class="footer-link">Gym & Fitness</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Liên hệ</h4>
+                    <div class="footer-contact">
+                        <p class="footer-contact-item">
+                            <span class="footer-contact-icon">📍</span>
+                            123 Nguyễn Huệ, Q.1, TP.HCM
+                        </p>
+                        <p class="footer-contact-item">
+                            <span class="footer-contact-icon">📞</span>
+                            028 1234 5678
+                        </p>
+                        <p class="footer-contact-item">
+                            <span class="footer-contact-icon">✉️</span>
+                            info@hanhotel.vn
+                        </p>
+                        <p class="footer-contact-item">
+                            <span class="footer-contact-icon">🕐</span>
+                            24/7 – Luôn sẵn sàng phục vụ
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 HAN Hotel. Tất cả quyền được bảo lưu.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/api.js" defer></script>
+    <script src="../js/khach-hang/Ntd_header.js" defer></script>
+    <script src="../js/khach-hang/Ntd_footer.js" defer></script>
+    <script src="../js/khach-hang/Ntd_dat-phong.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="HAN Hotel - Khách sạn 5 sao đẳng cấp tại trung tâm thành phố Hồ Chí Minh. Đặt phòng trực tuyến với giá tốt nhất.">
+    <meta name="keywords" content="HAN Hotel, khách sạn 5 sao, đặt phòng, TP.HCM, hotel luxury">
+    <title>HAN Hotel - Khách Sạn 5 Sao Đẳng Cấp</title>
+    <link rel="stylesheet" href="../css/reset.css">
+    <link rel="stylesheet" href="../css/Ntd_header.css">
+    <link rel="stylesheet" href="../css/Ntd_footer.css">
+    <link rel="stylesheet" href="../css/Ntd_trang-chu.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- ========== HEADER ========== -->
+    <header class="header" id="header">
+        <div class="header-container container">
+            <a href="Ntd_index.html" class="header-logo">
+                <span class="header-logo-icon">★</span>
+                <span class="header-logo-text">HAN <span class="header-logo-accent">Hotel</span></span>
+            </a>
+            <nav class="header-nav" id="mainNav">
+                <a href="Ntd_index.html" class="header-nav-item header-nav-item--active">Trang chủ</a>
+                <a href="Ntd_phong.html" class="header-nav-item">Phòng</a>
+                <a href="Ntd_dich-vu.html" class="header-nav-item">Dịch vụ</a>
+                <a href="Ntd_lien-he.html" class="header-nav-item">Liên hệ</a>
+            </nav>
+            <div class="header-actions">
+                <a href="Ntd_dang-nhap.html" class="btn btn-outline">Đăng nhập</a>
+                <a href="Ntd_dang-ky.html" class="btn btn-primary">Đăng ký</a>
+            </div>
+            <button class="header-mobile-toggle" id="mobileToggle" aria-label="Mở menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        <div class="mobile-menu-overlay" id="mobileOverlay"></div>
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="Ntd_index.html" class="mobile-menu-link mobile-menu-link--active">Trang chủ</a>
+            <a href="Ntd_phong.html" class="mobile-menu-link">Phòng</a>
+            <a href="Ntd_dich-vu.html" class="mobile-menu-link">Dịch vụ</a>
+            <a href="Ntd_lien-he.html" class="mobile-menu-link">Liên hệ</a>
+            <div class="mobile-menu-actions">
+                <a href="Ntd_dang-nhap.html" class="btn btn-outline btn-block">Đăng nhập</a>
+                <a href="Ntd_dang-ky.html" class="btn btn-primary btn-block">Đăng ký</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- ========== HERO SECTION ========== -->
+        <section class="home-hero">
+            <div class="home-hero-bg">
+                <img src="../images/hero.png" alt="HAN Hotel - Khách sạn 5 sao">
+            </div>
+            <div class="home-hero-overlay"></div>
+            <div class="home-hero-content container">
+                <span class="home-hero-badge">★ Khách sạn 5 sao ★</span>
+                <h1 class="home-hero-title">Chào mừng đến với HAN Hotel</h1>
+                <p class="home-hero-subtitle">Trải nghiệm đẳng cấp 5 sao tại trung tâm thành phố</p>
+                <div class="home-hero-actions">
+                    <a href="Ntd_dat-phong.html" class="btn btn-primary btn-lg">Đặt phòng ngay</a>
+                    <a href="Ntd_phong.html" class="btn btn-outline btn-lg">Xem phòng</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== ROOM TYPES ========== -->
+        <section class="home-rooms section-padding">
+            <div class="container">
+                <div class="home-section-header">
+                    <span class="home-section-badge">Loại phòng</span>
+                    <h2 class="home-section-title">Phòng Nghỉ Đẳng Cấp</h2>
+                    <p class="home-section-desc">Khám phá các loại phòng được thiết kế sang trọng với đầy đủ tiện nghi hiện đại</p>
+                </div>
+                <div class="home-rooms-grid">
+                    <!-- Standard -->
+                    <article class="home-room-card">
+                        <div class="home-room-card-image">
+                            <img src="../images/room-standard.png" alt="Phòng Standard" loading="lazy">
+                            <span class="home-room-card-badge">Standard</span>
+                        </div>
+                        <div class="home-room-card-content">
+                            <h3 class="home-room-card-title">Phòng Standard</h3>
+                            <p class="home-room-card-desc">Phòng tiện nghi với đầy đủ thiết bị cơ bản, phù hợp cho kỳ nghỉ thoải mái.</p>
+                            <div class="home-room-card-amenities">
+                                <span class="amenity-icon" title="WiFi">📶</span>
+                                <span class="amenity-icon" title="TV">📺</span>
+                                <span class="amenity-icon" title="AC">❄️</span>
+                                <span class="amenity-icon" title="Mini bar">🍸</span>
+                            </div>
+                            <div class="home-room-card-footer">
+                                <div class="home-room-card-price">
+                                    <span class="price-amount">800.000</span>
+                                    <span class="price-unit">VNĐ/đêm</span>
+                                </div>
+                                <a href="Ntd_phong.html" class="btn btn-outline btn-sm">Xem chi tiết</a>
+                            </div>
+                        </div>
+                    </article>
+                    <!-- Superior -->
+                    <article class="home-room-card">
+                        <div class="home-room-card-image">
+                            <img src="../images/room-superior.png" alt="Phòng Superior" loading="lazy">
+                            <span class="home-room-card-badge">Superior</span>
+                        </div>
+                        <div class="home-room-card-content">
+                            <h3 class="home-room-card-title">Phòng Superior</h3>
+                            <p class="home-room-card-desc">Không gian rộng rãi hơn với ban công city view và tiện nghi nâng cao.</p>
+                            <div class="home-room-card-amenities">
+                                <span class="amenity-icon" title="WiFi">📶</span>
+                                <span class="amenity-icon" title="TV">📺</span>
+                                <span class="amenity-icon" title="AC">❄️</span>
+                                <span class="amenity-icon" title="Mini bar">🍸</span>
+                                <span class="amenity-icon" title="Ban công">🌅</span>
+                            </div>
+                            <div class="home-room-card-footer">
+                                <div class="home-room-card-price">
+                                    <span class="price-amount">1.200.000</span>
+                                    <span class="price-unit">VNĐ/đêm</span>
+                                </div>
+                                <a href="Ntd_phong.html" class="btn btn-outline btn-sm">Xem chi tiết</a>
+                            </div>
+                        </div>
+                    </article>
+                    <!-- Deluxe -->
+                    <article class="home-room-card">
+                        <div class="home-room-card-image">
+                            <img src="../images/room-deluxe.png" alt="Phòng Deluxe" loading="lazy">
+                            <span class="home-room-card-badge">Deluxe</span>
+                        </div>
+                        <div class="home-room-card-content">
+                            <h3 class="home-room-card-title">Phòng Deluxe</h3>
+                            <p class="home-room-card-desc">Trải nghiệm xa hoa với phòng Deluxe view biển, bồn tắm và dịch vụ VIP.</p>
+                            <div class="home-room-card-amenities">
+                                <span class="amenity-icon" title="WiFi">📶</span>
+                                <span class="amenity-icon" title="TV">📺</span>
+                                <span class="amenity-icon" title="AC">❄️</span>
+                                <span class="amenity-icon" title="Mini bar">🍸</span>
+                                <span class="amenity-icon" title="Ban công">🌅</span>
+                                <span class="amenity-icon" title="Bồn tắm">🛁</span>
+                            </div>
+                            <div class="home-room-card-footer">
+                                <div class="home-room-card-price">
+                                    <span class="price-amount">1.800.000</span>
+                                    <span class="price-unit">VNĐ/đêm</span>
+                                </div>
+                                <a href="Ntd_phong.html" class="btn btn-outline btn-sm">Xem chi tiết</a>
+                            </div>
+                        </div>
+                    </article>
+                    <!-- Suite -->
+                    <article class="home-room-card">
+                        <div class="home-room-card-image">
+                            <img src="../images/room-suite.png" alt="Phòng Suite" loading="lazy">
+                            <span class="home-room-card-badge badge-premium">Suite</span>
+                        </div>
+                        <div class="home-room-card-content">
+                            <h3 class="home-room-card-title">Phòng Suite</h3>
+                            <p class="home-room-card-desc">Suite hoàng gia với phòng khách riêng, bếp mini và dịch vụ quản gia riêng.</p>
+                            <div class="home-room-card-amenities">
+                                <span class="amenity-icon" title="WiFi">📶</span>
+                                <span class="amenity-icon" title="TV">📺</span>
+                                <span class="amenity-icon" title="AC">❄️</span>
+                                <span class="amenity-icon" title="Mini bar">🍸</span>
+                                <span class="amenity-icon" title="Ban công">🌅</span>
+                                <span class="amenity-icon" title="Bồn tắm">🛁</span>
+                                <span class="amenity-icon" title="Phòng khách">🛋️</span>
+                            </div>
+                            <div class="home-room-card-footer">
+                                <div class="home-room-card-price">
+                                    <span class="price-amount">3.500.000</span>
+                                    <span class="price-unit">VNĐ/đêm</span>
+                                </div>
+                                <a href="Ntd_phong.html" class="btn btn-outline btn-sm">Xem chi tiết</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== SERVICES ========== -->
+        <section class="home-services section-padding">
+            <div class="container">
+                <div class="home-section-header">
+                    <span class="home-section-badge">Tiện ích</span>
+                    <h2 class="home-section-title">Dịch Vụ Xuất Sắc</h2>
+                    <p class="home-section-desc">Tận hưởng những dịch vụ đẳng cấp 5 sao trong kỳ nghỉ tại HAN Hotel</p>
+                </div>
+                <div class="home-services-grid">
+                    <article class="home-service-card">
+                        <div class="home-service-card-image">
+                            <img src="../images/service-restaurant.png" alt="Nhà hàng" loading="lazy">
+                        </div>
+                        <div class="home-service-card-content">
+                            <span class="home-service-card-icon">🍽️</span>
+                            <h3 class="home-service-card-title">Nhà hàng</h3>
+                            <p class="home-service-card-desc">Buffet sáng đa dạng, ẩm thực Á-Âu đẳng cấp với đầu bếp nổi tiếng.</p>
+                            <p class="home-service-card-price">Từ 250.000 VNĐ/người</p>
+                        </div>
+                    </article>
+                    <article class="home-service-card">
+                        <div class="home-service-card-image">
+                            <img src="../images/service-spa.png" alt="Spa" loading="lazy">
+                        </div>
+                        <div class="home-service-card-content">
+                            <span class="home-service-card-icon">💆</span>
+                            <h3 class="home-service-card-title">Spa & Massage</h3>
+                            <p class="home-service-card-desc">Trị liệu thư giãn toàn thân với kỹ thuật massage truyền thống và hiện đại.</p>
+                            <p class="home-service-card-price">Từ 500.000 VNĐ/lần</p>
+                        </div>
+                    </article>
+                    <article class="home-service-card">
+                        <div class="home-service-card-image">
+                            <img src="../images/service-pool.png" alt="Hồ bơi" loading="lazy">
+                        </div>
+                        <div class="home-service-card-content">
+                            <span class="home-service-card-icon">🏊</span>
+                            <h3 class="home-service-card-title">Hồ bơi</h3>
+                            <p class="home-service-card-desc">Hồ bơi ngoài trời panorama tầm nhìn thành phố với khu vực pool bar.</p>
+                            <p class="home-service-card-price">100.000 VNĐ/lượt</p>
+                        </div>
+                    </article>
+                    <article class="home-service-card">
+                        <div class="home-service-card-image">
+                            <img src="../images/service-gym.png" alt="Gym" loading="lazy">
+                        </div>
+                        <div class="home-service-card-content">
+                            <span class="home-service-card-icon">🏋️</span>
+                            <h3 class="home-service-card-title">Gym & Fitness</h3>
+                            <p class="home-service-card-desc">Phòng tập hiện đại với máy móc chuyên nghiệp và huấn luyện viên cá nhân.</p>
+                            <p class="home-service-card-price">80.000 VNĐ/lượt</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== STATS ========== -->
+        <section class="home-stats">
+            <div class="container">
+                <div class="home-stats-grid">
+                    <div class="home-stat-item">
+                        <span class="home-stat-number">120+</span>
+                        <span class="home-stat-label">Phòng nghỉ</span>
+                    </div>
+                    <div class="home-stat-item">
+                        <span class="home-stat-number">5000+</span>
+                        <span class="home-stat-label">Khách hàng</span>
+                    </div>
+                    <div class="home-stat-item">
+                        <span class="home-stat-number">50+</span>
+                        <span class="home-stat-label">Nhân viên</span>
+                    </div>
+                    <div class="home-stat-item">
+                        <span class="home-stat-number">4.8</span>
+                        <span class="home-stat-label">Đánh giá</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== TESTIMONIALS ========== -->
+        <section class="home-reviews section-padding">
+            <div class="container">
+                <div class="home-section-header">
+                    <span class="home-section-badge">Đánh giá</span>
+                    <h2 class="home-section-title">Khách Hàng Nói Gì Về Chúng Tôi</h2>
+                    <p class="home-section-desc">Những trải nghiệm thực tế từ khách hàng đã đặt phòng tại HAN Hotel</p>
+                </div>
+                <div class="home-reviews-grid">
+                    <article class="home-review-card">
+                        <div class="home-review-card-stars">★★★★★</div>
+                        <p class="home-review-card-text">"Phòng rất sạch sẽ và rộng rãi. Nhân viên nhiệt tình, buffet sáng tuyệt vời. Chắc chắn sẽ quay lại!"</p>
+                        <div class="home-review-card-author">
+                            <div class="home-review-card-avatar">NA</div>
+                            <div>
+                                <p class="home-review-card-name">Nguyễn Anh Tuấn</p>
+                                <p class="home-review-card-date">Tháng 12, 2025</p>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="home-review-card">
+                        <div class="home-review-card-stars">★★★★★</div>
+                        <p class="home-review-card-text">"Dịch vụ spa tuyệt đỉnh! Vị trí khách sạn thuận tiện, gần các điểm du lịch nổi tiếng. Rất hài lòng!"</p>
+                        <div class="home-review-card-author">
+                            <div class="home-review-card-avatar">TL</div>
+                            <div>
+                                <p class="home-review-card-name">Trần Lan Phương</p>
+                                <p class="home-review-card-date">Tháng 11, 2025</p>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="home-review-card">
+                        <div class="home-review-card-stars">★★★★☆</div>
+                        <p class="home-review-card-text">"Phòng Suite rất đẹp và sang trọng. Dịch vụ quản gia chu đáo. Giá hợp lý cho chất lượng 5 sao."</p>
+                        <div class="home-review-card-author">
+                            <div class="home-review-card-avatar">LM</div>
+                            <div>
+                                <p class="home-review-card-name">Lê Minh Hoàng</p>
+                                <p class="home-review-card-date">Tháng 10, 2025</p>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span class="footer-logo-icon">★</span>
+                        <span class="footer-logo-text">HAN <span>Hotel</span></span>
+                    </div>
+                    <p class="footer-desc">Khách sạn 5 sao hàng đầu tại trung tâm TP.HCM với dịch vụ đẳng cấp quốc tế và không gian sang trọng.</p>
+                    <div class="footer-social">
+                        <a href="#" class="footer-social-link" aria-label="Facebook">f</a>
+                        <a href="#" class="footer-social-link" aria-label="Instagram">in</a>
+                        <a href="#" class="footer-social-link" aria-label="YouTube">yt</a>
+                        <a href="#" class="footer-social-link" aria-label="Twitter">tw</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Khám phá</h4>
+                    <ul class="footer-links">
+                        <li><a href="Ntd_phong.html" class="footer-link">Phòng nghỉ</a></li>
+                        <li><a href="Ntd_dich-vu.html" class="footer-link">Dịch vụ</a></li>
+                        <li><a href="Ntd_dat-phong.html" class="footer-link">Đặt phòng</a></li>
+                        <li><a href="Ntd_lien-he.html" class="footer-link">Liên hệ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Dịch vụ</h4>
+                    <ul class="footer-links">
+                        <li><a href="Ntd_dich-vu.html" class="footer-link">Nhà hàng</a></li>
+                        <li><a href="Ntd_dich-vu.html" class="footer-link">Spa & Massage</a></li>
+                        <li><a href="Ntd_dich-vu.html" class="footer-link">Hồ bơi</a></li>
+                        <li><a href="Ntd_dich-vu.html" class="footer-link">Gym & Fitness</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Liên hệ</h4>
+                    <div class="footer-contact">
+                        <p class="footer-contact-item">
+                            <span class="footer-contact-icon">📍</span>
+                            123 Nguyễn Huệ, Q.1, TP.HCM
+                        </p>
+                        <p class="footer-contact-item">
+                            <span class="footer-contact-icon">📞</span>
+                            028 1234 5678
+                        </p>
+                        <p class="footer-contact-item">
+                            <span class="footer-contact-icon">✉️</span>
+                            info@hanhotel.vn
+                        </p>
+                        <p class="footer-contact-item">
+                            <span class="footer-contact-icon">🕐</span>
+                            24/7 – Luôn sẵn sàng phục vụ
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 HAN Hotel. Tất cả quyền được bảo lưu.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/khach-hang/Ntd_header.js" defer></script>
+    <script src="../js/khach-hang/Ntd_footer.js" defer></script>
+    <script src="../js/khach-hang/Ntd_trang-chu.js" defer></script>
+</body>
+</html>

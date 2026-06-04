@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quản lý đặt phòng - HAN Hotel Admin</title>
+  <link rel="stylesheet" href="../css/reset.css">
+  <link rel="stylesheet" href="../css/Blqh_sidebar.css">
+  <link rel="stylesheet" href="../css/Blqh_quan-tri.css">
+</head>
+<body>
+  <button class="sidebar-toggle" aria-label="Menu">☰</button>
+  <div class="sidebar-overlay"></div>
+
+  <aside class="sidebar">
+    <div class="sidebar-logo">
+      <a href="Blqh_index.html">HAN Hotel <span>Admin Panel</span></a>
+    </div>
+    <nav class="sidebar-menu">
+      <a href="Blqh_index.html" class="menu-item">📊 Dashboard</a>
+      <a href="Blqh_phong.html" class="menu-item">🏨 Phòng</a>
+      <a href="Blqh_loai-phong.html" class="menu-item">🏷️ Loại phòng</a>
+      <a href="Blqh_dat-phong.html" class="menu-item active">📋 Đặt phòng</a>
+      <a href="Blqh_khach-hang.html" class="menu-item">👥 Khách hàng</a>
+      <a href="Blqh_nhan-vien.html" class="menu-item">👨‍💼 Nhân viên</a>
+      <a href="Blqh_dich-vu.html" class="menu-item">🛎️ Dịch vụ</a>
+      <a href="Blqh_khuyen-mai.html" class="menu-item">🎁 Khuyến mãi</a>
+      <a href="Blqh_hoa-don.html" class="menu-item">🧾 Hóa đơn</a>
+      <a href="Blqh_danh-gia.html" class="menu-item">⭐ Đánh giá</a>
+    </nav>
+    <div class="sidebar-user">
+      <span>👤 Admin</span>
+      <a href="Blqh_dang-nhap.html">Đăng xuất</a>
+    </div>
+  </aside>
+
+  <main class="admin-content">
+    <div class="top-bar">
+      <h1>📋 Quản lý đặt phòng</h1>
+      <div class="top-bar-actions">
+        <input type="text" placeholder="Tìm kiếm đặt phòng...">
+        <button class="notification-btn" aria-label="Thông báo">🔔</button>
+        <div class="user-avatar">A</div>
+      </div>
+    </div>
+
+    <div class="page-content">
+      <!-- Page Header -->
+      <div class="page-header">
+        <div></div>
+        <button class="btn btn-primary" id="open-add-booking">+ Tạo đặt phòng</button>
+      </div>
+
+      <!-- Filter Bar -->
+      <div class="filter-bar">
+        <select id="status-filter">
+          <option value="">Tất cả trạng thái</option>
+          <option value="cho-xac-nhan">Chờ xác nhận</option>
+          <option value="da-xac-nhan">Đã xác nhận</option>
+          <option value="dang-luu-tru">Đang lưu trú</option>
+          <option value="da-tra-phong">Đã trả phòng</option>
+          <option value="da-huy">Đã hủy</option>
+        </select>
+        <input type="date" title="Từ ngày">
+        <input type="date" title="Đến ngày">
+      </div>
+
+      <!-- Bookings Table -->
+      <div class="table-container">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>STT</th>
+              <th>Mã đặt</th>
+              <th>Khách hàng</th>
+              <th>Phòng</th>
+              <th>Ngày nhận</th>
+              <th>Ngày trả</th>
+              <th>Tiền cọc</th>
+              <th>Trạng thái</th>
+              <th>Hành động</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td><strong>DP001</strong></td>
+              <td>Nguyễn Văn An</td>
+              <td>201 - Suite</td>
+              <td>15/06/2026</td>
+              <td>18/06/2026</td>
+              <td>1.050.000đ</td>
+              <td><span class="badge badge-green">Đang lưu trú</span></td>
+              <td class="action-buttons">
+                <button class="btn btn-view">Xem</button>
+                <button class="btn btn-edit">Sửa</button>
+              </td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td><strong>DP002</strong></td>
+              <td>Trần Thị Bình</td>
+              <td>305 - Deluxe</td>
+              <td>16/06/2026</td>
+              <td>20/06/2026</td>
+              <td>900.000đ</td>
+              <td><span class="badge badge-blue">Đã xác nhận</span></td>
+              <td class="action-buttons">
+                <button class="btn btn-view">Xem</button>
+                <button class="btn btn-edit">Sửa</button>
+              </td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td><strong>DP003</strong></td>
+              <td>Lê Hoàng Cường</td>
+              <td>102 - Standard</td>
+              <td>14/06/2026</td>
+              <td>16/06/2026</td>
+              <td>400.000đ</td>
+              <td><span class="badge badge-yellow">Chờ xác nhận</span></td>
+              <td class="action-buttons">
+                <button class="btn btn-view">Xem</button>
+                <button class="btn btn-edit">Sửa</button>
+                <button class="btn btn-delete">Hủy</button>
+              </td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td><strong>DP004</strong></td>
+              <td>Phạm Minh Đức</td>
+              <td>410 - Superior</td>
+              <td>10/06/2026</td>
+              <td>12/06/2026</td>
+              <td>600.000đ</td>
+              <td><span class="badge badge-gray">Đã trả phòng</span></td>
+              <td class="action-buttons">
+                <button class="btn btn-view">Xem</button>
+              </td>
+            </tr>
+            <tr>
+              <td>5</td>
+              <td><strong>DP005</strong></td>
+              <td>Hoàng Thị Em</td>
+              <td>103 - Standard</td>
+              <td>13/06/2026</td>
+              <td>15/06/2026</td>
+              <td>400.000đ</td>
+              <td><span class="badge badge-red">Đã hủy</span></td>
+              <td class="action-buttons">
+                <button class="btn btn-view">Xem</button>
+              </td>
+            </tr>
+            <tr>
+              <td>6</td>
+              <td><strong>DP006</strong></td>
+              <td>Võ Đình Phong</td>
+              <td>302 - Deluxe</td>
+              <td>17/06/2026</td>
+              <td>19/06/2026</td>
+              <td>900.000đ</td>
+              <td><span class="badge badge-blue">Đã xác nhận</span></td>
+              <td class="action-buttons">
+                <button class="btn btn-view">Xem</button>
+                <button class="btn btn-edit">Sửa</button>
+              </td>
+            </tr>
+            <tr>
+              <td>7</td>
+              <td><strong>DP007</strong></td>
+              <td>Nguyễn Thị Hạnh</td>
+              <td>501 - Suite</td>
+              <td>14/06/2026</td>
+              <td>17/06/2026</td>
+              <td>1.050.000đ</td>
+              <td><span class="badge badge-green">Đang lưu trú</span></td>
+              <td class="action-buttons">
+                <button class="btn btn-view">Xem</button>
+                <button class="btn btn-edit">Sửa</button>
+              </td>
+            </tr>
+            <tr>
+              <td>8</td>
+              <td><strong>DP008</strong></td>
+              <td>Lý Văn Kiên</td>
+              <td>202 - Superior</td>
+              <td>18/06/2026</td>
+              <td>22/06/2026</td>
+              <td>720.000đ</td>
+              <td><span class="badge badge-yellow">Chờ xác nhận</span></td>
+              <td class="action-buttons">
+                <button class="btn btn-view">Xem</button>
+                <button class="btn btn-edit">Sửa</button>
+                <button class="btn btn-delete">Hủy</button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="pagination">
+          <button>«</button>
+          <button class="active">1</button>
+          <button>2</button>
+          <button>»</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Add Booking Modal -->
+  <div class="modal-overlay" id="booking-modal">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 id="modal-title-booking">Tạo đặt phòng mới</h2>
+        <button class="modal-close">✕</button>
+      </div>
+      <div class="modal-body">
+        <form id="booking-form">
+          <div class="two-col">
+            <div class="form-group">
+              <label for="khach-hang-dat">Khách hàng</label>
+              <select id="khach-hang-dat">
+                <option value="">Chọn khách hàng</option>
+                <option value="KH001">KH001 - Nguyễn Văn An</option>
+                <option value="KH002">KH002 - Trần Thị Bình</option>
+                <option value="KH003">KH003 - Lê Hoàng Cường</option>
+                <option value="KH004">KH004 - Phạm Minh Đức</option>
+                <option value="KH005">KH005 - Hoàng Thị Em</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="phong-dat">Phòng</label>
+              <select id="phong-dat">
+                <option value="">Chọn phòng</option>
+                <option value="101">101 - Standard</option>
+                <option value="201">201 - Superior</option>
+                <option value="301">301 - Deluxe</option>
+                <option value="501">501 - Suite</option>
+              </select>
+            </div>
+          </div>
+          <div class="two-col">
+            <div class="form-group">
+              <label for="ngay-nhan">Ngày nhận</label>
+              <input type="date" id="ngay-nhan">
+            </div>
+            <div class="form-group">
+              <label for="ngay-tra">Ngày trả</label>
+              <input type="date" id="ngay-tra">
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="tien-coc">Tiền cọc (VNĐ)</label>
+            <input type="number" id="tien-coc" placeholder="Ví dụ: 500000">
+          </div>
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary">Hủy</button>
+        <button class="btn btn-primary">Tạo đặt phòng</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="../js/api.js" defer></script>
+    <script src="../js/quan-tri/Blqh_sidebar.js" defer></script>
+    <script src="../js/quan-tri/Blqh_dat-phong.js" defer></script>
+</body>
+</html>

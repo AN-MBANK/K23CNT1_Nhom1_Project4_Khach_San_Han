@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - HAN Hotel Admin</title>
+  <link rel="stylesheet" href="../css/reset.css">
+  <link rel="stylesheet" href="../css/Blqh_sidebar.css">
+  <link rel="stylesheet" href="../css/Blqh_quan-tri.css">
+  <link rel="stylesheet" href="../css/Blqh_dashboard.css">
+  <link rel="stylesheet" href="../css/Blqh_bieu-do.css">
+</head>
+<body>
+  <!-- Mobile Toggle -->
+  <button class="sidebar-toggle" aria-label="Menu">☰</button>
+  <div class="sidebar-overlay"></div>
+
+  <aside class="sidebar">
+    <div class="sidebar-logo">
+      <a href="Blqh_index.html">HAN Hotel <span>Admin Panel</span></a>
+    </div>
+    <nav class="sidebar-menu">
+      <a href="Blqh_index.html" class="menu-item active">📊 Dashboard</a>
+      <a href="Blqh_phong.html" class="menu-item">🏨 Phòng</a>
+      <a href="Blqh_loai-phong.html" class="menu-item">🏷️ Loại phòng</a>
+      <a href="Blqh_dat-phong.html" class="menu-item">📋 Đặt phòng</a>
+      <a href="Blqh_khach-hang.html" class="menu-item">👥 Khách hàng</a>
+      <a href="Blqh_nhan-vien.html" class="menu-item">👨‍💼 Nhân viên</a>
+      <a href="Blqh_dich-vu.html" class="menu-item">🛎️ Dịch vụ</a>
+      <a href="Blqh_khuyen-mai.html" class="menu-item">🎁 Khuyến mãi</a>
+      <a href="Blqh_hoa-don.html" class="menu-item">🧾 Hóa đơn</a>
+      <a href="Blqh_danh-gia.html" class="menu-item">⭐ Đánh giá</a>
+    </nav>
+    <div class="sidebar-user">
+      <span>👤 Admin</span>
+      <a href="Blqh_dang-nhap.html">Đăng xuất</a>
+    </div>
+  </aside>
+
+  <main class="admin-content">
+    <div class="top-bar">
+      <h1>📊 Dashboard</h1>
+      <div class="top-bar-actions">
+        <input type="text" placeholder="Tìm kiếm...">
+        <button class="notification-btn" aria-label="Thông báo">🔔</button>
+        <div class="user-avatar">A</div>
+      </div>
+    </div>
+
+    <div class="page-content">
+      <!-- Stats Cards -->
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-icon rooms">🏨</div>
+          <div class="stat-info">
+            <h3>120</h3>
+            <p>Tổng phòng</p>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon bookings">📋</div>
+          <div class="stat-info">
+            <h3>15</h3>
+            <p>Đặt phòng hôm nay</p>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon revenue">💰</div>
+          <div class="stat-info">
+            <h3>125.000.000đ</h3>
+            <p>Doanh thu tháng này</p>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon customers">👥</div>
+          <div class="stat-info">
+            <h3>38</h3>
+            <p>Khách hàng mới</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Revenue Chart -->
+      <div class="content-section">
+        <h2>📈 Biểu đồ doanh thu 6 tháng</h2>
+        <div class="chart-card">
+          <div class="chart-card-body">
+            <div class="chart-placeholder-bars" id="revenue-chart"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Room Status Overview -->
+      <div class="content-section">
+        <h2>🏠 Tình trạng phòng</h2>
+        <div class="status-grid">
+          <div class="status-card available">
+            <div class="count">45</div>
+            <div class="label">Trống</div>
+          </div>
+          <div class="status-card occupied">
+            <div class="count">60</div>
+            <div class="label">Đang sử dụng</div>
+          </div>
+          <div class="status-card maintenance">
+            <div class="count">5</div>
+            <div class="label">Đang bảo trì</div>
+          </div>
+          <div class="status-card reserved">
+            <div class="count">10</div>
+            <div class="label">Đã đặt</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dashboard Grid: Recent Bookings + Active Promotions -->
+      <div class="dashboard-grid">
+        <!-- Recent Bookings -->
+        <div class="recent-bookings">
+          <div class="section-header">
+            <h2>📋 Đặt phòng gần đây</h2>
+          </div>
+          <table>
+            <thead>
+              <tr>
+                <th>Mã đặt</th>
+                <th>Khách hàng</th>
+                <th>Phòng</th>
+                <th>Ngày nhận</th>
+                <th>Trạng thái</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>DP001</strong></td>
+                <td>Nguyễn Văn An</td>
+                <td>201 - Suite</td>
+                <td>15/06/2026</td>
+                <td><span class="badge badge-green">Đang lưu trú</span></td>
+              </tr>
+              <tr>
+                <td><strong>DP002</strong></td>
+                <td>Trần Thị Bình</td>
+                <td>305 - Deluxe</td>
+                <td>16/06/2026</td>
+                <td><span class="badge badge-blue">Đã xác nhận</span></td>
+              </tr>
+              <tr>
+                <td><strong>DP003</strong></td>
+                <td>Lê Hoàng Cường</td>
+                <td>102 - Standard</td>
+                <td>14/06/2026</td>
+                <td><span class="badge badge-yellow">Chờ xác nhận</span></td>
+              </tr>
+              <tr>
+                <td><strong>DP004</strong></td>
+                <td>Phạm Minh Đức</td>
+                <td>410 - Superior</td>
+                <td>12/06/2026</td>
+                <td><span class="badge badge-gray">Đã trả phòng</span></td>
+              </tr>
+              <tr>
+                <td><strong>DP005</strong></td>
+                <td>Hoàng Thị Em</td>
+                <td>103 - Standard</td>
+                <td>13/06/2026</td>
+                <td><span class="badge badge-red">Đã hủy</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Active Promotions -->
+        <div>
+          <div class="section-header">
+            <h2>🎁 Khuyến mãi đang hoạt động</h2>
+          </div>
+          <div class="promo-grid" style="grid-template-columns: 1fr;">
+            <div class="promo-card">
+              <span class="promo-code">SUMMER2026</span>
+              <h4>Khuyến mãi mùa hè</h4>
+              <div class="promo-discount">-15%</div>
+              <div class="promo-date">01/06/2026 - 31/08/2026</div>
+            </div>
+            <div class="promo-card">
+              <span class="promo-code">WELCOME10</span>
+              <h4>Chào mừng khách mới</h4>
+              <div class="promo-discount">-10%</div>
+              <div class="promo-date">01/01/2026 - 31/12/2026</div>
+            </div>
+            <div class="promo-card">
+              <span class="promo-code">VIP20</span>
+              <h4>Ưu đãi VIP</h4>
+              <div class="promo-discount">-20%</div>
+              <div class="promo-date">01/05/2026 - 30/09/2026</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="../js/api.js" defer></script>
+    <script src="../js/quan-tri/Blqh_sidebar.js" defer></script>
+    <script src="../js/quan-tri/Blqh_dashboard.js" defer></script>
+</body>
+</html>

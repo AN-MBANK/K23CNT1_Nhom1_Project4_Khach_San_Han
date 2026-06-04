@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Chi tiết phòng 101 - Standard tại HAN Hotel. Đặt phòng với giá tốt nhất.">
+    <title>Phòng 101 - Standard - HAN Hotel</title>
+    <link rel="stylesheet" href="../css/reset.css">
+    <link rel="stylesheet" href="../css/Ntd_header.css">
+    <link rel="stylesheet" href="../css/Ntd_footer.css">
+    <link rel="stylesheet" href="../css/Ntd_chi-tiet-phong.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- ========== HEADER ========== -->
+    <header class="header" id="header">
+        <div class="header-container container">
+            <a href="Ntd_index.html" class="header-logo">
+                <span class="header-logo-icon">📊</span>
+                <span class="header-logo-text">HAN <span class="header-logo-accent">Hotel</span></span>
+            </a>
+            <nav class="header-nav" id="mainNav">
+                <a href="Ntd_index.html" class="header-nav-item">Trang chủ</a>
+                <a href="Ntd_phong.html" class="header-nav-item header-nav-item--active">Phòng</a>
+                <a href="Ntd_dich-vu.html" class="header-nav-item">Dịch vụ</a>
+                <a href="Ntd_lien-he.html" class="header-nav-item">Liên hệ</a>
+            </nav>
+            <div class="header-actions">
+                <a href="Ntd_dang-nhap.html" class="btn btn-outline">Đăng nhập</a>
+                <a href="Ntd_dang-ky.html" class="btn btn-primary">Đăng ký</a>
+            </div>
+            <button class="header-mobile-toggle" id="mobileToggle" aria-label="Mở menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        <div class="mobile-menu-overlay" id="mobileOverlay"></div>
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="Ntd_index.html" class="mobile-menu-link">Trang chủ</a>
+            <a href="Ntd_phong.html" class="mobile-menu-link mobile-menu-link--active">Phòng</a>
+            <a href="Ntd_dich-vu.html" class="mobile-menu-link">Dịch vụ</a>
+            <a href="Ntd_lien-he.html" class="mobile-menu-link">Liên hệ</a>
+            <div class="mobile-menu-actions">
+                <a href="Ntd_dang-nhap.html" class="btn btn-outline btn-block">Đăng nhập</a>
+                <a href="Ntd_dang-ky.html" class="btn btn-primary btn-block">Đăng ký</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="room-detail section-padding">
+        <div class="container">
+            <!-- Breadcrumb -->
+            <nav class="room-detail-breadcrumb" aria-label="Breadcrumb">
+                <a href="Ntd_index.html" class="breadcrumb-link">Trang chủ</a>
+                <span class="breadcrumb-sep">›</span>
+                <a href="Ntd_phong.html" class="breadcrumb-link">Phòng</a>
+                <span class="breadcrumb-sep">›</span>
+                <span class="breadcrumb-current">Phòng 101</span>
+            </nav>
+
+            <div class="room-detail-grid">
+                <!-- Left: Room Info -->
+                <div class="room-detail-main">
+                    <!-- Image Gallery -->
+                    <div class="room-detail-gallery">
+                        <div class="room-detail-gallery-main">
+                            <img id="mainImage" src="../images/room-standard.png" alt="Phòng 101 - Standard">
+                        </div>
+                        <div class="room-detail-gallery-thumbs">
+                            <button class="gallery-thumb gallery-thumb--active" data-img="../images/room-standard.png">
+                                <img src="../images/room-standard.png" alt="Thumbnail 1">
+                            </button>
+                            <button class="gallery-thumb" data-img="../images/room-superior.png">
+                                <img src="../images/room-superior.png" alt="Thumbnail 2">
+                            </button>
+                            <button class="gallery-thumb" data-img="../images/room-deluxe.png">
+                                <img src="../images/room-deluxe.png" alt="Thumbnail 3">
+                            </button>
+                            <button class="gallery-thumb" data-img="../images/room-suite.png">
+                                <img src="../images/room-suite.png" alt="Thumbnail 4">
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Room Info -->
+                    <div class="room-detail-info">
+                        <div class="room-detail-info-header">
+                            <div class="room-detail-info-badges">
+                                <span class="badge badge-type">Standard</span>
+                                <span class="badge badge-status badge-status--available">Còn phòng</span>
+                            </div>
+                            <h1 class="room-detail-info-title">Phòng 101 - Standard</h1>
+                            <div class="room-detail-info-meta">
+                                <span>📍 Tầng 1</span>
+                                <span>👥 Tối đa 2 người</span>
+                                <span>📐 25m²</span>
+                            </div>
+                            <div class="room-detail-info-price">
+                                <span class="price-amount price-amount--large">800.000</span>
+                                <span class="price-unit">VNĐ/đêm</span>
+                            </div>
+                        </div>
+
+                        <div class="room-detail-info-desc">
+                            <h2 class="room-detail-section-title">Mô tả phòng</h2>
+                            <p>Phòng Standard tại HAN Hotel mang đến không gian nghỉ ngơi thoải mái với thiết kế hiện đại và đầy đủ tiện nghi cơ bản. Phòng được trang bị giường đôi êm ái, phòng tắm sạch sẽ với vòi sen, cùng ban công nhìn ra đường phố. Đây là lựa chọn hoàn hảo cho du khách muốn trải nghiệm dịch vụ khách sạn 5 sao với mức giá hợp lý.</p>
+                        </div>
+
+                        <!-- Amenities -->
+                        <div class="room-detail-amenities">
+                            <h2 class="room-detail-section-title">Tiện nghi phòng</h2>
+                            <div class="room-detail-amenities-grid">
+                                <div class="room-detail-amenity">
+                                    <span class="amenity-icon-large">📶</span>
+                                    <span>WiFi miễn phí</span>
+                                </div>
+                                <div class="room-detail-amenity">
+                                    <span class="amenity-icon-large">📺</span>
+                                    <span>TV màn hình phẳng 43"</span>
+                                </div>
+                                <div class="room-detail-amenity">
+                                    <span class="amenity-icon-large">❄️</span>
+                                    <span>Điều hòa trung tâm</span>
+                                </div>
+                                <div class="room-detail-amenity">
+                                    <span class="amenity-icon-large">🍸</span>
+                                    <span>Mini bar</span>
+                                </div>
+                                <div class="room-detail-amenity">
+                                    <span class="amenity-icon-large">🧊</span>
+                                    <span>Tủ lạnh</span>
+                                </div>
+                                <div class="room-detail-amenity">
+                                    <span class="amenity-icon-large">🌅</span>
+                                    <span>Ban công</span>
+                                </div>
+                                <div class="room-detail-amenity">
+                                    <span class="amenity-icon-large">🛁</span>
+                                    <span>Phòng tắm riêng</span>
+                                </div>
+                                <div class="room-detail-amenity">
+                                    <span class="amenity-icon-large">🔒</span>
+                                    <span>An toàn 24/7</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Reviews Section -->
+                    <div class="room-detail-reviews">
+                        <div class="room-detail-reviews-header">
+                            <h2 class="room-detail-section-title">Đánh giá từ khách hàng</h2>
+                            <div class="room-detail-reviews-average">
+                                <span class="reviews-score">4.7</span>
+                                <div class="reviews-stars">★★★★★</div>
+                                <span class="reviews-count">(23 đánh giá)</span>
+                            </div>
+                        </div>
+
+                        <div class="room-detail-reviews-list">
+                            <article class="review-item">
+                                <div class="review-item-header">
+                                    <div class="review-item-author">
+                                        <div class="review-item-avatar">NA</div>
+                                        <div>
+                                            <p class="review-item-name">Nguyễn Anh Tuấn</p>
+                                            <p class="review-item-date">15/12/2025</p>
+                                        </div>
+                                    </div>
+                                    <div class="review-item-stars">★★★★★</div>
+                                </div>
+                                <p class="review-item-text">Phòng rất sạch sẽ và gọn gàng. Nhân viên dọn phòng chu đáo. WiFi mạnh, có đủ tiện nghi cơ bản. Rất hài lòng với kỳ nghỉ tại đây!</p>
+                            </article>
+
+                            <article class="review-item">
+                                <div class="review-item-header">
+                                    <div class="review-item-author">
+                                        <div class="review-item-avatar">TL</div>
+                                        <div>
+                                            <p class="review-item-name">Trần Lan Phương</p>
+                                            <p class="review-item-date">08/11/2025</p>
+                                        </div>
+                                    </div>
+                                    <div class="review-item-stars">★★★★☆</div>
+                                </div>
+                                <p class="review-item-text">Phòng Standard khá rộng so với giá. Vị trí tầng 1 tiện lợi, gần sảnh. Mini bar đa dạng đồ uống. Chỉ tiếc ban công nhìn ra đường ồn một chút.</p>
+                            </article>
+
+                            <article class="review-item">
+                                <div class="review-item-header">
+                                    <div class="review-item-author">
+                                        <div class="review-item-avatar">LM</div>
+                                        <div>
+                                            <p class="review-item-name">Lê Minh Hoàng</p>
+                                            <p class="review-item-date">22/10/2025</p>
+                                        </div>
+                                    </div>
+                                    <div class="review-item-stars">★★★★★</div>
+                                </div>
+                                <p class="review-item-text">Đặt phòng qua web rất dễ dàng. Check-in nhanh chóng. Phòng đúng như mô tả, sạch sẽ và thoải mái. Sẽ quay lại khi đến TP.HCM.</p>
+                            </article>
+                        </div>
+
+                        <!-- Write Review Form -->
+                        <div class="review-form">
+                            <h3 class="review-form-title">Viết đánh giá của bạn</h3>
+                            <form class="review-form-content" id="reviewForm">
+                                <div class="review-form-rating">
+                                    <span class="review-form-label">Đánh giá:</span>
+                                    <div class="review-form-stars" id="starRating">
+                                        <span class="star-btn" data-star="1">★</span>
+                                        <span class="star-btn" data-star="2">★</span>
+                                        <span class="star-btn" data-star="3">★</span>
+                                        <span class="star-btn" data-star="4">★</span>
+                                        <span class="star-btn" data-star="5">★</span>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="reviewText" class="form-label">Nội dung đánh giá</label>
+                                    <textarea id="reviewText" class="form-textarea" rows="4" placeholder="Chia sẻ trải nghiệm của bạn..."></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary">Gửi đánh giá</button>
+                            </form>
+                        </div>
+                    </div>
+
+                    <!-- Similar Rooms -->
+                    <div class="room-detail-similar">
+                        <h2 class="room-detail-section-title">Phòng tương tự</h2>
+                        <div class="room-detail-similar-grid">
+                            <article class="similar-room-card">
+                                <div class="similar-room-card-image">
+                                    <img src="../images/room-standard.png" alt="Phòng 103" loading="lazy">
+                                </div>
+                                <div class="similar-room-card-content">
+                                    <h3 class="similar-room-card-title">Phòng 103</h3>
+                                    <p class="similar-room-card-type">Standard · Tầng 1</p>
+                                    <p class="similar-room-card-price">800.000 VNĐ/đêm</p>
+                                    <a href="chi-tiet-phong.html?phong=103" class="btn btn-outline btn-sm">Xem chi tiết</a>
+                                </div>
+                            </article>
+                            <article class="similar-room-card">
+                                <div class="similar-room-card-image">
+                                    <img src="../images/room-superior.png" alt="Phòng 105" loading="lazy">
+                                </div>
+                                <div class="similar-room-card-content">
+                                    <h3 class="similar-room-card-title">Phòng 105</h3>
+                                    <p class="similar-room-card-type">Superior · Tầng 2</p>
+                                    <p class="similar-room-card-price">1.200.000 VNĐ/đêm</p>
+                                    <a href="chi-tiet-phong.html?phong=105" class="btn btn-outline btn-sm">Xem chi tiết</a>
+                                </div>
+                            </article>
+                            <article class="similar-room-card">
+                                <div class="similar-room-card-image">
+                                    <img src="../images/room-superior.png" alt="Phòng 106" loading="lazy">
+                                </div>
+                                <div class="similar-room-card-content">
+                                    <h3 class="similar-room-card-title">Phòng 106</h3>
+                                    <p class="similar-room-card-type">Superior · Tầng 2</p>
+                                    <p class="similar-room-card-price">1.200.000 VNĐ/đêm</p>
+                                    <a href="chi-tiet-phong.html?phong=106" class="btn btn-outline btn-sm">Xem chi tiết</a>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Booking Sidebar -->
+                <aside class="room-detail-booking-panel">
+                    <div class="booking-panel-card">
+                        <h3 class="booking-panel-title">Đặt phòng ngay</h3>
+                        <form id="bookingForm">
+                            <div class="form-group">
+                                <label for="checkinDate" class="form-label">Ngày nhận phòng</label>
+                                <input type="date" id="checkinDate" class="form-input" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="checkoutDate" class="form-label">Ngày trả phòng</label>
+                                <input type="date" id="checkoutDate" class="form-input" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="guestCount" class="form-label">Số khách</label>
+                                <select id="guestCount" class="form-select">
+                                    <option value="1">1 người</option>
+                                    <option value="2" selected>2 người</option>
+                                    <option value="3">3 người</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="promoCode" class="form-label">Mã khuyến mãi</label>
+                                <input type="text" id="promoCode" class="form-input" placeholder="Nhập mã khuyến mãi">
+                            </div>
+
+                            <!-- Price Breakdown -->
+                            <div class="booking-panel-breakdown">
+                                <div class="breakdown-row">
+                                    <span>Giá phòng (800.000đ x 1 đêm)</span>
+                                    <span>800.000đ</span>
+                                </div>
+                                <div class="breakdown-row breakdown-row--discount">
+                                    <span>Khuyến mãi</span>
+                                    <span>-0đ</span>
+                                </div>
+                                <div class="breakdown-row breakdown-row--total">
+                                    <span>Tổng cộng</span>
+                                    <span>800.000đ</span>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block btn-lg">Đặt phòng</button>
+                        </form>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span class="footer-logo-icon">★</span>
+                        <span class="footer-logo-text">HAN <span>Hotel</span></span>
+                    </div>
+                    <p class="footer-desc">Khách sạn 5 sao hàng đầu tại trung tâm TP.HCM với dịch vụ đẳng cấp quốc tế và không gian sang trọng.</p>
+                    <div class="footer-social">
+                        <a href="#" class="footer-social-link" aria-label="Facebook">f</a>
+                        <a href="#" class="footer-social-link" aria-label="Instagram">in</a>
+                        <a href="#" class="footer-social-link" aria-label="YouTube">yt</a>
+                        <a href="#" class="footer-social-link" aria-label="Twitter">tw</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Khám phá</h4>
+                    <ul class="footer-links">
+                        <li><a href="Ntd_index.html" class="footer-link">Trang chủ</a></li>
+                        <li><a href="Ntd_phong.html" class="footer-link">Phòng nghỉ</a></li>
+                        <li><a href="Ntd_dich-vu.html" class="footer-link">Dịch vụ</a></li>
+                        <li><a href="Ntd_lien-he.html" class="footer-link">Liên hệ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Dịch vụ</h4>
+                    <ul class="footer-links">
+                        <li><a href="Ntd_dich-vu.html" class="footer-link">Nhà hàng</a></li>
+                        <li><a href="Ntd_dich-vu.html" class="footer-link">Spa & Massage</a></li>
+                        <li><a href="Ntd_dich-vu.html" class="footer-link">Hồ bơi</a></li>
+                        <li><a href="Ntd_dich-vu.html" class="footer-link">Gym & Fitness</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Liên hệ</h4>
+                    <div class="footer-contact">
+                        <p class="footer-contact-item">
+                            <span class="footer-contact-icon">📍</span>
+                            123 Nguyễn Huệ, Q.1, TP.HCM
+                        </p>
+                        <p class="footer-contact-item">
+                            <span class="footer-contact-icon">📞</span>
+                            028 1234 5678
+                        </p>
+                        <p class="footer-contact-item">
+                            <span class="footer-contact-icon">✉️</span>
+                            info@hanhotel.vn
+                        </p>
+                        <p class="footer-contact-item">
+                            <span class="footer-contact-icon">🕐</span>
+                            24/7 – Luôn sẵn sàng phục vụ
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 HAN Hotel. Tất cả quyền được bảo lưu.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/api.js" defer></script>
+    <script src="../js/khach-hang/Ntd_header.js" defer></script>
+    <script src="../js/khach-hang/Ntd_footer.js" defer></script>
+    <script src="../js/khach-hang/Ntd_chi-tiet-phong.js" defer></script>
+</body>
+</html>
